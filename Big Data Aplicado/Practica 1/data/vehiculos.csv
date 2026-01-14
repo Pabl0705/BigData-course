@@ -1,0 +1,101 @@
+id_vehiculo,matricula,marca_modelo,capacidad_carga,fecha_adquisicion,consumo_l_100km
+VH-1000,4231 XDW,Ford Transit,1970 kg,2017-06-06,9.6
+VH-1001,A 1431 IN,Renault Kangoo,No especificado,,8.2
+VH-1002,A 8504 KO,Renault Kangoo,No especificado,2022-08-19,10.5
+VH-1003,7231 MSW,Citroen Berlingo,1672 kg,,8.7
+VH-1004,NA 2699 DH,Ford Transit,1486,2015-09-13,10.1
+VH-1005,LE 3102 HA,Mercedes Sprinter,1316,2022-08-11,11.0
+VH-1006,CU 9039 PD,Ford Transit,1588 kg,,9.4
+VH-1007,Z 6031 NH,Mercedes Sprinter,681,2023-07-28,8.8
+VH-1008,GU 6731 UC,Citroen Berlingo,1131 kg,2019-11-26,11.2
+VH-1009,ZA 2641 ZN,Citroen Berlingo,640,2017-01-03,11.3
+VH-1010,0743 ZFB,Citroen Berlingo,718,2020-07-28,9.9
+VH-1011,8901 VHZ,Renault Kangoo,1540 kg,2015-10-04,11.1
+VH-1012,MA 2338 WS,Citroen Berlingo,No especificado,2024-03-26,9.2
+VH-1013,AV 9467 CX,Mercedes Sprinter,1559,2022-11-25,11.9
+VH-1014,MA 9346 AZ,Renault Kangoo,1972 kg,2017-01-08,7.2
+VH-1015,SE 7880 GU,Renault Kangoo,No especificado,2020-06-22,9.6
+VH-1016,6001 BVN,Renault Kangoo,1841 kg,2024-06-04,11.0
+VH-1017,CA 4309 XE,Mercedes Sprinter,1925,2017-01-05,10.8
+VH-1018,9964 CJH,Mercedes Sprinter,No especificado,2015-10-28,7.6
+VH-1019,SS 0066 DS,Mercedes Sprinter,754,2019-07-30,10.1
+VH-1020,BA 3460 FY,Mercedes Sprinter,1314,2016-11-09,9.3
+VH-1021,HU 8971 HU,Renault Kangoo,No especificado,2015-12-01,10.3
+VH-1022,NA 4067 PC,Renault Kangoo,1768 kg,2016-04-28,11.8
+VH-1023,7408 VCG,Mercedes Sprinter,1243,2019-05-21,10.9
+VH-1024,4511 PRY,Renault Kangoo,835,2023-10-17,11.2
+VH-1025,TO 4784 CS,Renault Kangoo,No especificado,2019-06-18,9.5
+VH-1026,GE 0784 DG,Ford Transit,1085 kg,2015-08-05,7.2
+VH-1027,A 2190 YG,Ford Transit,1200 kg,2016-05-05,10.3
+VH-1028,CU 0748 DL,Renault Kangoo,1990 kg,2015-10-24,9.6
+VH-1029,O 8145 IV,Ford Transit,No especificado,2019-07-10,11.2
+VH-1030,2709 VFB,Renault Kangoo,851,2023-04-07,9.7
+VH-1031,4952 LLH,Renault Kangoo,1093 kg,2023-06-27,7.2
+VH-1032,0813 HVZ,Ford Transit,908 kg,2022-02-25,7.3
+VH-1033,7798 HFC,Renault Kangoo,985,2021-08-03,11.0
+VH-1034,3200 KGJ,Ford Transit,No especificado,2017-03-26,6.6
+VH-1035,AV 7017 PZ,Citroen Berlingo,1959 kg,2017-01-26,11.4
+VH-1036,M 3475 XS,Ford Transit,No especificado,2022-04-14,7.3
+VH-1037,L 3326 UM,Citroen Berlingo,1703 kg,2016-07-05,6.9
+VH-1038,Z 9320 XY,Ford Transit,No especificado,2018-08-07,7.2
+VH-1039,6605 KGG,Citroen Berlingo,1386 kg,2017-04-15,11.1
+VH-1040,SO 2818 KA,Ford Transit,1499 kg,2023-01-27,7.7
+VH-1041,0495 DHL,Ford Transit,No especificado,2020-01-12,11.6
+VH-1042,8744 NBN,Renault Kangoo,No especificado,2016-06-02,9.9
+VH-1043,1677 NRK,Renault Kangoo,1759,2017-09-20,8.8
+VH-1044,7373 NKW,Mercedes Sprinter,No especificado,2021-03-10,7.5
+VH-1045,7127 GZR,Ford Transit,1697 kg,,6.5
+VH-1046,7520 BSG,Ford Transit,1240 kg,2023-04-09,6.7
+VH-1047,4860 KGM,Citroen Berlingo,No especificado,2021-03-07,8.8
+VH-1048,CS 3675 WB,Ford Transit,634 kg,2018-07-18,11.1
+VH-1049,0648 GXS,Mercedes Sprinter,623 kg,2021-04-21,7.3
+VH-1050,AL 8371 SX,Renault Kangoo,No especificado,2024-03-25,11.6
+VH-1051,1619 JHF,Mercedes Sprinter,962 kg,2018-06-09,10.2
+VH-1052,CO 9893 YW,Citroen Berlingo,519 kg,2017-08-12,9.6
+VH-1053,ZA 7367 UI,Mercedes Sprinter,1845,2017-09-17,9.7
+VH-1054,LO 7915 MY,Ford Transit,No especificado,2020-02-28,11.9
+VH-1055,IB 4572 AL,Citroen Berlingo,1902,2022-11-01,11.9
+VH-1056,4251 JJG,Renault Kangoo,1320,2021-10-09,11.7
+VH-1057,4302 ZBL,Renault Kangoo,1166 kg,2021-04-04,8.2
+VH-1058,3610 SGP,Citroen Berlingo,No especificado,2015-10-01,7.8
+VH-1059,5506 KFH,Mercedes Sprinter,791,2023-04-10,11.1
+VH-1060,6565 FKP,Citroen Berlingo,No especificado,2021-11-28,7.7
+VH-1061,V 0848 GB,Citroen Berlingo,No especificado,2023-02-24,11.9
+VH-1062,6511 VKJ,Renault Kangoo,No especificado,2021-04-17,9.2
+VH-1063,SA 2365 WG,Ford Transit,1269,2019-01-16,7.1
+VH-1064,TF 7588 IA,Ford Transit,1790 kg,2020-08-08,9.9
+VH-1065,BA 9224 SF,Renault Kangoo,No especificado,2021-05-10,7.6
+VH-1066,AL 8997 VH,Renault Kangoo,No especificado,2022-04-07,10.6
+VH-1067,BI 5195 PJ,Mercedes Sprinter,1067 kg,2020-06-28,8.3
+VH-1068,H 9693 NW,Renault Kangoo,912 kg,2024-06-10,7.0
+VH-1069,2555 GFZ,Ford Transit,1033,2021-09-11,9.0
+VH-1070,1686 JKX,Renault Kangoo,1165 kg,2021-09-18,11.4
+VH-1071,TF 5530 EN,Mercedes Sprinter,668 kg,2016-04-29,9.0
+VH-1072,MA 6164 WA,Mercedes Sprinter,744,2016-12-28,11.5
+VH-1073,8322 BDT,Ford Transit,1642,2020-07-06,7.9
+VH-1074,8971 ZPY,Renault Kangoo,No especificado,2016-05-15,8.6
+VH-1075,PM 6384 SC,Renault Kangoo,No especificado,2017-03-24,11.8
+VH-1076,4970 XCG,Mercedes Sprinter,No especificado,2024-05-19,10.4
+VH-1077,TO 2214 VX,Citroen Berlingo,1288,2023-02-14,8.2
+VH-1078,5172 JLB,Ford Transit,662 kg,2024-01-25,8.1
+VH-1079,O 6358 IF,Mercedes Sprinter,1372 kg,2020-08-22,10.1
+VH-1080,P 3636 VJ,Citroen Berlingo,817,2023-05-07,10.1
+VH-1081,6647 ZJK,Ford Transit,No especificado,2019-01-11,10.3
+VH-1082,AB 9541 FG,Mercedes Sprinter,No especificado,2024-05-07,6.5
+VH-1083,T 2324 NO,Mercedes Sprinter,1593 kg,2021-12-08,10.8
+VH-1084,1886 RWZ,Mercedes Sprinter,1474,2022-09-28,8.7
+VH-1085,4157 DNW,Ford Transit,1019,2017-12-11,7.7
+VH-1086,T 0819 XZ,Citroen Berlingo,No especificado,2016-10-13,10.0
+VH-1087,SA 4048 IF,Renault Kangoo,No especificado,2017-07-27,10.8
+VH-1088,GU 1510 FS,Mercedes Sprinter,957 kg,2019-06-11,9.8
+VH-1089,7968 HXL,Ford Transit,No especificado,2019-02-25,8.3
+VH-1090,0948 SND,Ford Transit,750 kg,2016-05-29,8.9
+VH-1091,2158 SBR,Citroen Berlingo,1521,2020-03-01,8.9
+VH-1092,BI 4434 HX,Ford Transit,1555 kg,2015-10-31,10.1
+VH-1093,1069 GTP,Renault Kangoo,1684,2020-02-22,6.7
+VH-1094,5482 RWV,Renault Kangoo,1245,2017-12-30,7.0
+VH-1095,SS 7112 SV,Citroen Berlingo,1819,2015-12-01,10.4
+VH-1096,0157 KZL,Renault Kangoo,814 kg,2020-04-15,10.1
+VH-1097,SS 7362 LD,Citroen Berlingo,1224 kg,2019-01-30,11.4
+VH-1098,B 3126 SA,Citroen Berlingo,No especificado,,10.0
+VH-1099,AL 0812 LO,Ford Transit,1107,,11.8

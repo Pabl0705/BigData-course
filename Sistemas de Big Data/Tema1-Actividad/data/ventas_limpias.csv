@@ -1,0 +1,2241 @@
+InvoiceId,CustomerId,FirstName,LastName,Country,BillingCountry,InvoiceDate,year,month,year_month,TrackId,UnitPrice,Quantity,total_linea
+1,2,Leonie,Köhler,Germany,Germany,2009-01-01,2009,1,2009-01,2,0.99,1,0.99
+1,2,Leonie,Köhler,Germany,Germany,2009-01-01,2009,1,2009-01,4,0.99,1,0.99
+2,4,Bjørn,Hansen,Norway,Norway,2009-01-02,2009,1,2009-01,6,0.99,1,0.99
+2,4,Bjørn,Hansen,Norway,Norway,2009-01-02,2009,1,2009-01,8,0.99,1,0.99
+2,4,Bjørn,Hansen,Norway,Norway,2009-01-02,2009,1,2009-01,10,0.99,1,0.99
+2,4,Bjørn,Hansen,Norway,Norway,2009-01-02,2009,1,2009-01,12,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,16,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,20,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,24,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,28,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,32,0.99,1,0.99
+3,8,Daan,Peeters,Belgium,Belgium,2009-01-03,2009,1,2009-01,36,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,42,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,48,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,54,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,60,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,66,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,72,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,78,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,84,0.99,1,0.99
+4,14,Mark,Philips,Canada,Canada,2009-01-06,2009,1,2009-01,90,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,99,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,108,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,117,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,126,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,135,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,144,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,153,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,162,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,171,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,180,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,189,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,198,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,207,0.99,1,0.99
+5,23,John,Gordon,USA,USA,2009-01-11,2009,1,2009-01,216,0.99,1,0.99
+6,37,Fynn,Zimmermann,Germany,Germany,2009-01-19,2009,1,2009-01,230,0.99,1,0.99
+7,38,Niklas,Schröder,Germany,Germany,2009-02-01,2009,2,2009-02,231,0.99,1,0.99
+7,38,Niklas,Schröder,Germany,Germany,2009-02-01,2009,2,2009-02,232,0.99,1,0.99
+8,40,Dominique,Lefebvre,France,France,2009-02-01,2009,2,2009-02,234,0.99,1,0.99
+8,40,Dominique,Lefebvre,France,France,2009-02-01,2009,2,2009-02,236,0.99,1,0.99
+9,42,Wyatt,Girard,France,France,2009-02-02,2009,2,2009-02,238,0.99,1,0.99
+9,42,Wyatt,Girard,France,France,2009-02-02,2009,2,2009-02,240,0.99,1,0.99
+9,42,Wyatt,Girard,France,France,2009-02-02,2009,2,2009-02,242,0.99,1,0.99
+9,42,Wyatt,Girard,France,France,2009-02-02,2009,2,2009-02,244,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,248,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,252,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,256,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,260,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,264,0.99,1,0.99
+10,46,Hugh,O'Reilly,Ireland,Ireland,2009-02-03,2009,2,2009-02,268,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,274,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,280,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,286,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,292,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,298,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,304,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,310,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,316,0.99,1,0.99
+11,52,Emma,Jones,United Kingdom,United Kingdom,2009-02-06,2009,2,2009-02,322,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,331,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,340,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,349,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,358,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,367,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,376,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,385,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,394,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,403,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,412,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,421,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,430,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,439,0.99,1,0.99
+12,2,Leonie,Köhler,Germany,Germany,2009-02-11,2009,2,2009-02,448,0.99,1,0.99
+13,16,Frank,Harris,USA,USA,2009-02-19,2009,2,2009-02,462,0.99,1,0.99
+14,17,Jack,Smith,USA,USA,2009-03-04,2009,3,2009-03,463,0.99,1,0.99
+14,17,Jack,Smith,USA,USA,2009-03-04,2009,3,2009-03,464,0.99,1,0.99
+15,19,Tim,Goyer,USA,USA,2009-03-04,2009,3,2009-03,466,0.99,1,0.99
+15,19,Tim,Goyer,USA,USA,2009-03-04,2009,3,2009-03,468,0.99,1,0.99
+16,21,Kathy,Chase,USA,USA,2009-03-05,2009,3,2009-03,470,0.99,1,0.99
+16,21,Kathy,Chase,USA,USA,2009-03-05,2009,3,2009-03,472,0.99,1,0.99
+16,21,Kathy,Chase,USA,USA,2009-03-05,2009,3,2009-03,474,0.99,1,0.99
+16,21,Kathy,Chase,USA,USA,2009-03-05,2009,3,2009-03,476,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,480,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,484,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,488,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,492,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,496,0.99,1,0.99
+17,25,Victor,Stevens,USA,USA,2009-03-06,2009,3,2009-03,500,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,506,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,512,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,518,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,524,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,530,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,536,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,542,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,548,0.99,1,0.99
+18,31,Martha,Silk,Canada,Canada,2009-03-09,2009,3,2009-03,554,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,563,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,572,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,581,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,590,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,599,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,608,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,617,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,626,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,635,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,644,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,653,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,662,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,671,0.99,1,0.99
+19,40,Dominique,Lefebvre,France,France,2009-03-14,2009,3,2009-03,680,0.99,1,0.99
+20,54,Steve,Murray,United Kingdom,United Kingdom,2009-03-22,2009,3,2009-03,694,0.99,1,0.99
+21,55,Mark,Taylor,Australia,Australia,2009-04-04,2009,4,2009-04,695,0.99,1,0.99
+21,55,Mark,Taylor,Australia,Australia,2009-04-04,2009,4,2009-04,696,0.99,1,0.99
+22,57,Luis,Rojas,Chile,Chile,2009-04-04,2009,4,2009-04,698,0.99,1,0.99
+22,57,Luis,Rojas,Chile,Chile,2009-04-04,2009,4,2009-04,700,0.99,1,0.99
+23,59,Puja,Srivastava,India,India,2009-04-05,2009,4,2009-04,702,0.99,1,0.99
+23,59,Puja,Srivastava,India,India,2009-04-05,2009,4,2009-04,704,0.99,1,0.99
+23,59,Puja,Srivastava,India,India,2009-04-05,2009,4,2009-04,706,0.99,1,0.99
+23,59,Puja,Srivastava,India,India,2009-04-05,2009,4,2009-04,708,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,712,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,716,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,720,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,724,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,728,0.99,1,0.99
+24,4,Bjørn,Hansen,Norway,Norway,2009-04-06,2009,4,2009-04,732,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,738,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,744,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,750,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,756,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,762,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,768,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,774,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,780,0.99,1,0.99
+25,10,Eduardo,Martins,Brazil,Brazil,2009-04-09,2009,4,2009-04,786,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,795,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,804,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,813,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,822,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,831,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,840,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,849,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,858,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,867,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,876,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,885,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,894,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,903,0.99,1,0.99
+26,19,Tim,Goyer,USA,USA,2009-04-14,2009,4,2009-04,912,0.99,1,0.99
+27,33,Ellie,Sullivan,Canada,Canada,2009-04-22,2009,4,2009-04,926,0.99,1,0.99
+28,34,João,Fernandes,Portugal,Portugal,2009-05-05,2009,5,2009-05,927,0.99,1,0.99
+28,34,João,Fernandes,Portugal,Portugal,2009-05-05,2009,5,2009-05,928,0.99,1,0.99
+29,36,Hannah,Schneider,Germany,Germany,2009-05-05,2009,5,2009-05,930,0.99,1,0.99
+29,36,Hannah,Schneider,Germany,Germany,2009-05-05,2009,5,2009-05,932,0.99,1,0.99
+30,38,Niklas,Schröder,Germany,Germany,2009-05-06,2009,5,2009-05,934,0.99,1,0.99
+30,38,Niklas,Schröder,Germany,Germany,2009-05-06,2009,5,2009-05,936,0.99,1,0.99
+30,38,Niklas,Schröder,Germany,Germany,2009-05-06,2009,5,2009-05,938,0.99,1,0.99
+30,38,Niklas,Schröder,Germany,Germany,2009-05-06,2009,5,2009-05,940,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,944,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,948,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,952,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,956,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,960,0.99,1,0.99
+31,42,Wyatt,Girard,France,France,2009-05-07,2009,5,2009-05,964,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,970,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,976,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,982,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,988,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,994,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,1000,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,1006,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,1012,0.99,1,0.99
+32,48,Johannes,Van der Berg,Netherlands,Netherlands,2009-05-10,2009,5,2009-05,1018,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1027,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1036,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1045,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1054,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1063,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1072,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1081,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1090,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1099,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1108,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1117,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1126,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1135,0.99,1,0.99
+33,57,Luis,Rojas,Chile,Chile,2009-05-15,2009,5,2009-05,1144,0.99,1,0.99
+34,12,Roberto,Almeida,Brazil,Brazil,2009-05-23,2009,5,2009-05,1158,0.99,1,0.99
+35,13,Fernanda,Ramos,Brazil,Brazil,2009-06-05,2009,6,2009-06,1159,0.99,1,0.99
+35,13,Fernanda,Ramos,Brazil,Brazil,2009-06-05,2009,6,2009-06,1160,0.99,1,0.99
+36,15,Jennifer,Peterson,Canada,Canada,2009-06-05,2009,6,2009-06,1162,0.99,1,0.99
+36,15,Jennifer,Peterson,Canada,Canada,2009-06-05,2009,6,2009-06,1164,0.99,1,0.99
+37,17,Jack,Smith,USA,USA,2009-06-06,2009,6,2009-06,1166,0.99,1,0.99
+37,17,Jack,Smith,USA,USA,2009-06-06,2009,6,2009-06,1168,0.99,1,0.99
+37,17,Jack,Smith,USA,USA,2009-06-06,2009,6,2009-06,1170,0.99,1,0.99
+37,17,Jack,Smith,USA,USA,2009-06-06,2009,6,2009-06,1172,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1176,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1180,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1184,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1188,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1192,0.99,1,0.99
+38,21,Kathy,Chase,USA,USA,2009-06-07,2009,6,2009-06,1196,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1202,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1208,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1214,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1220,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1226,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1232,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1238,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1244,0.99,1,0.99
+39,27,Patrick,Gray,USA,USA,2009-06-10,2009,6,2009-06,1250,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1259,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1268,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1277,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1286,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1295,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1304,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1313,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1322,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1331,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1340,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1349,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1358,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1367,0.99,1,0.99
+40,36,Hannah,Schneider,Germany,Germany,2009-06-15,2009,6,2009-06,1376,0.99,1,0.99
+41,50,Enrique,Muñoz,Spain,Spain,2009-06-23,2009,6,2009-06,1390,0.99,1,0.99
+42,51,Joakim,Johansson,Sweden,Sweden,2009-07-06,2009,7,2009-07,1391,0.99,1,0.99
+42,51,Joakim,Johansson,Sweden,Sweden,2009-07-06,2009,7,2009-07,1392,0.99,1,0.99
+43,53,Phil,Hughes,United Kingdom,United Kingdom,2009-07-06,2009,7,2009-07,1394,0.99,1,0.99
+43,53,Phil,Hughes,United Kingdom,United Kingdom,2009-07-06,2009,7,2009-07,1396,0.99,1,0.99
+44,55,Mark,Taylor,Australia,Australia,2009-07-07,2009,7,2009-07,1398,0.99,1,0.99
+44,55,Mark,Taylor,Australia,Australia,2009-07-07,2009,7,2009-07,1400,0.99,1,0.99
+44,55,Mark,Taylor,Australia,Australia,2009-07-07,2009,7,2009-07,1402,0.99,1,0.99
+44,55,Mark,Taylor,Australia,Australia,2009-07-07,2009,7,2009-07,1404,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1408,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1412,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1416,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1420,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1424,0.99,1,0.99
+45,59,Puja,Srivastava,India,India,2009-07-08,2009,7,2009-07,1428,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1434,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1440,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1446,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1452,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1458,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1464,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1470,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1476,0.99,1,0.99
+46,6,Helena,Holý,Czech Republic,Czech Republic,2009-07-11,2009,7,2009-07,1482,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1491,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1500,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1509,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1518,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1527,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1536,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1545,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1554,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1563,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1572,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1581,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1590,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1599,0.99,1,0.99
+47,15,Jennifer,Peterson,Canada,Canada,2009-07-16,2009,7,2009-07,1608,0.99,1,0.99
+48,29,Robert,Brown,Canada,Canada,2009-07-24,2009,7,2009-07,1622,0.99,1,0.99
+49,30,Edward,Francis,Canada,Canada,2009-08-06,2009,8,2009-08,1623,0.99,1,0.99
+49,30,Edward,Francis,Canada,Canada,2009-08-06,2009,8,2009-08,1624,0.99,1,0.99
+50,32,Aaron,Mitchell,Canada,Canada,2009-08-06,2009,8,2009-08,1626,0.99,1,0.99
+50,32,Aaron,Mitchell,Canada,Canada,2009-08-06,2009,8,2009-08,1628,0.99,1,0.99
+51,34,João,Fernandes,Portugal,Portugal,2009-08-07,2009,8,2009-08,1630,0.99,1,0.99
+51,34,João,Fernandes,Portugal,Portugal,2009-08-07,2009,8,2009-08,1632,0.99,1,0.99
+51,34,João,Fernandes,Portugal,Portugal,2009-08-07,2009,8,2009-08,1634,0.99,1,0.99
+51,34,João,Fernandes,Portugal,Portugal,2009-08-07,2009,8,2009-08,1636,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1640,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1644,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1648,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1652,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1656,0.99,1,0.99
+52,38,Niklas,Schröder,Germany,Germany,2009-08-08,2009,8,2009-08,1660,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1666,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1672,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1678,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1684,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1690,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1696,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1702,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1708,0.99,1,0.99
+53,44,Terhi,Hämäläinen,Finland,Finland,2009-08-11,2009,8,2009-08,1714,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1723,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1732,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1741,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1750,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1759,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1768,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1777,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1786,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1795,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1804,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1813,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1822,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1831,0.99,1,0.99
+54,53,Phil,Hughes,United Kingdom,United Kingdom,2009-08-16,2009,8,2009-08,1840,0.99,1,0.99
+55,8,Daan,Peeters,Belgium,Belgium,2009-08-24,2009,8,2009-08,1854,0.99,1,0.99
+56,9,Kara,Nielsen,Denmark,Denmark,2009-09-06,2009,9,2009-09,1855,0.99,1,0.99
+56,9,Kara,Nielsen,Denmark,Denmark,2009-09-06,2009,9,2009-09,1856,0.99,1,0.99
+57,11,Alexandre,Rocha,Brazil,Brazil,2009-09-06,2009,9,2009-09,1858,0.99,1,0.99
+57,11,Alexandre,Rocha,Brazil,Brazil,2009-09-06,2009,9,2009-09,1860,0.99,1,0.99
+58,13,Fernanda,Ramos,Brazil,Brazil,2009-09-07,2009,9,2009-09,1862,0.99,1,0.99
+58,13,Fernanda,Ramos,Brazil,Brazil,2009-09-07,2009,9,2009-09,1864,0.99,1,0.99
+58,13,Fernanda,Ramos,Brazil,Brazil,2009-09-07,2009,9,2009-09,1866,0.99,1,0.99
+58,13,Fernanda,Ramos,Brazil,Brazil,2009-09-07,2009,9,2009-09,1868,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1872,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1876,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1880,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1884,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1888,0.99,1,0.99
+59,17,Jack,Smith,USA,USA,2009-09-08,2009,9,2009-09,1892,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1898,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1904,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1910,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1916,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1922,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1928,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1934,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1940,0.99,1,0.99
+60,23,John,Gordon,USA,USA,2009-09-11,2009,9,2009-09,1946,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,1955,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,1964,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,1973,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,1982,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,1991,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2000,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2009,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2018,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2027,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2036,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2045,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2054,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2063,0.99,1,0.99
+61,32,Aaron,Mitchell,Canada,Canada,2009-09-16,2009,9,2009-09,2072,0.99,1,0.99
+62,46,Hugh,O'Reilly,Ireland,Ireland,2009-09-24,2009,9,2009-09,2086,0.99,1,0.99
+63,47,Lucas,Mancini,Italy,Italy,2009-10-07,2009,10,2009-10,2087,0.99,1,0.99
+63,47,Lucas,Mancini,Italy,Italy,2009-10-07,2009,10,2009-10,2088,0.99,1,0.99
+64,49,Stanisław,Wójcik,Poland,Poland,2009-10-07,2009,10,2009-10,2090,0.99,1,0.99
+64,49,Stanisław,Wójcik,Poland,Poland,2009-10-07,2009,10,2009-10,2092,0.99,1,0.99
+65,51,Joakim,Johansson,Sweden,Sweden,2009-10-08,2009,10,2009-10,2094,0.99,1,0.99
+65,51,Joakim,Johansson,Sweden,Sweden,2009-10-08,2009,10,2009-10,2096,0.99,1,0.99
+65,51,Joakim,Johansson,Sweden,Sweden,2009-10-08,2009,10,2009-10,2098,0.99,1,0.99
+65,51,Joakim,Johansson,Sweden,Sweden,2009-10-08,2009,10,2009-10,2100,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2104,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2108,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2112,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2116,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2120,0.99,1,0.99
+66,55,Mark,Taylor,Australia,Australia,2009-10-09,2009,10,2009-10,2124,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2130,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2136,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2142,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2148,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2154,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2160,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2166,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2172,0.99,1,0.99
+67,2,Leonie,Köhler,Germany,Germany,2009-10-12,2009,10,2009-10,2178,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2187,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2196,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2205,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2214,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2223,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2232,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2241,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2250,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2259,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2268,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2277,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2286,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2295,0.99,1,0.99
+68,11,Alexandre,Rocha,Brazil,Brazil,2009-10-17,2009,10,2009-10,2304,0.99,1,0.99
+69,25,Victor,Stevens,USA,USA,2009-10-25,2009,10,2009-10,2318,0.99,1,0.99
+70,26,Richard,Cunningham,USA,USA,2009-11-07,2009,11,2009-11,2319,0.99,1,0.99
+70,26,Richard,Cunningham,USA,USA,2009-11-07,2009,11,2009-11,2320,0.99,1,0.99
+71,28,Julia,Barnett,USA,USA,2009-11-07,2009,11,2009-11,2322,0.99,1,0.99
+71,28,Julia,Barnett,USA,USA,2009-11-07,2009,11,2009-11,2324,0.99,1,0.99
+72,30,Edward,Francis,Canada,Canada,2009-11-08,2009,11,2009-11,2326,0.99,1,0.99
+72,30,Edward,Francis,Canada,Canada,2009-11-08,2009,11,2009-11,2328,0.99,1,0.99
+72,30,Edward,Francis,Canada,Canada,2009-11-08,2009,11,2009-11,2330,0.99,1,0.99
+72,30,Edward,Francis,Canada,Canada,2009-11-08,2009,11,2009-11,2332,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2336,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2340,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2344,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2348,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2352,0.99,1,0.99
+73,34,João,Fernandes,Portugal,Portugal,2009-11-09,2009,11,2009-11,2356,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2362,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2368,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2374,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2380,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2386,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2392,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2398,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2404,0.99,1,0.99
+74,40,Dominique,Lefebvre,France,France,2009-11-12,2009,11,2009-11,2410,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2419,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2428,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2437,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2446,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2455,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2464,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2473,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2482,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2491,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2500,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2509,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2518,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2527,0.99,1,0.99
+75,49,Stanisław,Wójcik,Poland,Poland,2009-11-17,2009,11,2009-11,2536,0.99,1,0.99
+76,4,Bjørn,Hansen,Norway,Norway,2009-11-25,2009,11,2009-11,2550,0.99,1,0.99
+77,5,František,Wichterlová,Czech Republic,Czech Republic,2009-12-08,2009,12,2009-12,2551,0.99,1,0.99
+77,5,František,Wichterlová,Czech Republic,Czech Republic,2009-12-08,2009,12,2009-12,2552,0.99,1,0.99
+78,7,Astrid,Gruber,Austria,Austria,2009-12-08,2009,12,2009-12,2554,0.99,1,0.99
+78,7,Astrid,Gruber,Austria,Austria,2009-12-08,2009,12,2009-12,2556,0.99,1,0.99
+79,9,Kara,Nielsen,Denmark,Denmark,2009-12-09,2009,12,2009-12,2558,0.99,1,0.99
+79,9,Kara,Nielsen,Denmark,Denmark,2009-12-09,2009,12,2009-12,2560,0.99,1,0.99
+79,9,Kara,Nielsen,Denmark,Denmark,2009-12-09,2009,12,2009-12,2562,0.99,1,0.99
+79,9,Kara,Nielsen,Denmark,Denmark,2009-12-09,2009,12,2009-12,2564,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2568,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2572,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2576,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2580,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2584,0.99,1,0.99
+80,13,Fernanda,Ramos,Brazil,Brazil,2009-12-10,2009,12,2009-12,2588,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2594,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2600,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2606,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2612,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2618,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2624,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2630,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2636,0.99,1,0.99
+81,19,Tim,Goyer,USA,USA,2009-12-13,2009,12,2009-12,2642,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2651,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2660,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2669,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2678,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2687,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2696,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2705,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2714,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2723,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2732,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2741,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2750,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2759,0.99,1,0.99
+82,28,Julia,Barnett,USA,USA,2009-12-18,2009,12,2009-12,2768,0.99,1,0.99
+83,42,Wyatt,Girard,France,France,2009-12-26,2009,12,2009-12,2782,0.99,1,0.99
+84,43,Isabelle,Mercier,France,France,2010-01-08,2010,1,2010-01,2783,0.99,1,0.99
+84,43,Isabelle,Mercier,France,France,2010-01-08,2010,1,2010-01,2784,0.99,1,0.99
+85,45,Ladislav,Kovács,Hungary,Hungary,2010-01-08,2010,1,2010-01,2786,0.99,1,0.99
+85,45,Ladislav,Kovács,Hungary,Hungary,2010-01-08,2010,1,2010-01,2788,0.99,1,0.99
+86,47,Lucas,Mancini,Italy,Italy,2010-01-09,2010,1,2010-01,2790,0.99,1,0.99
+86,47,Lucas,Mancini,Italy,Italy,2010-01-09,2010,1,2010-01,2792,0.99,1,0.99
+86,47,Lucas,Mancini,Italy,Italy,2010-01-09,2010,1,2010-01,2794,0.99,1,0.99
+86,47,Lucas,Mancini,Italy,Italy,2010-01-09,2010,1,2010-01,2796,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2800,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2804,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2808,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2812,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2816,0.99,1,0.99
+87,51,Joakim,Johansson,Sweden,Sweden,2010-01-10,2010,1,2010-01,2820,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2826,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2832,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2838,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2844,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2850,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2856,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2862,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2868,1.99,1,1.99
+88,57,Luis,Rojas,Chile,Chile,2010-01-13,2010,1,2010-01,2874,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2883,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2892,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2901,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2910,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2919,1.99,1,1.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2928,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2937,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2946,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2955,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2964,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2973,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2982,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,2991,0.99,1,0.99
+89,7,Astrid,Gruber,Austria,Austria,2010-01-18,2010,1,2010-01,3000,0.99,1,0.99
+90,21,Kathy,Chase,USA,USA,2010-01-26,2010,1,2010-01,3014,0.99,1,0.99
+91,22,Heather,Leacock,USA,USA,2010-02-08,2010,2,2010-02,3015,0.99,1,0.99
+91,22,Heather,Leacock,USA,USA,2010-02-08,2010,2,2010-02,3016,0.99,1,0.99
+92,24,Frank,Ralston,USA,USA,2010-02-08,2010,2,2010-02,3018,0.99,1,0.99
+92,24,Frank,Ralston,USA,USA,2010-02-08,2010,2,2010-02,3020,0.99,1,0.99
+93,26,Richard,Cunningham,USA,USA,2010-02-09,2010,2,2010-02,3022,0.99,1,0.99
+93,26,Richard,Cunningham,USA,USA,2010-02-09,2010,2,2010-02,3024,0.99,1,0.99
+93,26,Richard,Cunningham,USA,USA,2010-02-09,2010,2,2010-02,3026,0.99,1,0.99
+93,26,Richard,Cunningham,USA,USA,2010-02-09,2010,2,2010-02,3028,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3032,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3036,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3040,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3044,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3048,0.99,1,0.99
+94,30,Edward,Francis,Canada,Canada,2010-02-10,2010,2,2010-02,3052,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3058,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3064,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3070,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3076,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3082,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3088,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3094,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3100,0.99,1,0.99
+95,36,Hannah,Schneider,Germany,Germany,2010-02-13,2010,2,2010-02,3106,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3115,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3124,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3133,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3142,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3151,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3160,0.99,1,0.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3169,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3178,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3187,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3196,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3205,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3214,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3223,1.99,1,1.99
+96,45,Ladislav,Kovács,Hungary,Hungary,2010-02-18,2010,2,2010-02,3232,1.99,1,1.99
+97,59,Puja,Srivastava,India,India,2010-02-26,2010,2,2010-02,3246,1.99,1,1.99
+98,1,Luís,Gonçalves,Brazil,Brazil,2010-03-11,2010,3,2010-03,3247,1.99,1,1.99
+98,1,Luís,Gonçalves,Brazil,Brazil,2010-03-11,2010,3,2010-03,3248,1.99,1,1.99
+99,3,François,Tremblay,Canada,Canada,2010-03-11,2010,3,2010-03,3250,1.99,1,1.99
+99,3,François,Tremblay,Canada,Canada,2010-03-11,2010,3,2010-03,3252,1.99,1,1.99
+100,5,František,Wichterlová,Czech Republic,Czech Republic,2010-03-12,2010,3,2010-03,3254,0.99,1,0.99
+100,5,František,Wichterlová,Czech Republic,Czech Republic,2010-03-12,2010,3,2010-03,3256,0.99,1,0.99
+100,5,František,Wichterlová,Czech Republic,Czech Republic,2010-03-12,2010,3,2010-03,3258,0.99,1,0.99
+100,5,František,Wichterlová,Czech Republic,Czech Republic,2010-03-12,2010,3,2010-03,3260,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3264,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3268,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3272,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3276,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3280,0.99,1,0.99
+101,9,Kara,Nielsen,Denmark,Denmark,2010-03-13,2010,3,2010-03,3284,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3290,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3296,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3302,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3308,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3314,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3320,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3326,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3332,0.99,1,0.99
+102,15,Jennifer,Peterson,Canada,Canada,2010-03-16,2010,3,2010-03,3338,1.99,1,1.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3347,1.99,1,1.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3356,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3365,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3374,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3383,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3392,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3401,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3410,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3419,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3428,1.99,1,1.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3437,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3446,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3455,0.99,1,0.99
+103,24,Frank,Ralston,USA,USA,2010-03-21,2010,3,2010-03,3464,0.99,1,0.99
+104,38,Niklas,Schröder,Germany,Germany,2010-03-29,2010,3,2010-03,3478,0.99,1,0.99
+105,39,Camille,Bernard,France,France,2010-04-11,2010,4,2010-04,3479,0.99,1,0.99
+105,39,Camille,Bernard,France,France,2010-04-11,2010,4,2010-04,3480,0.99,1,0.99
+106,41,Marc,Dubois,France,France,2010-04-11,2010,4,2010-04,3482,0.99,1,0.99
+106,41,Marc,Dubois,France,France,2010-04-11,2010,4,2010-04,3484,0.99,1,0.99
+107,43,Isabelle,Mercier,France,France,2010-04-12,2010,4,2010-04,3486,0.99,1,0.99
+107,43,Isabelle,Mercier,France,France,2010-04-12,2010,4,2010-04,3488,0.99,1,0.99
+107,43,Isabelle,Mercier,France,France,2010-04-12,2010,4,2010-04,3490,0.99,1,0.99
+107,43,Isabelle,Mercier,France,France,2010-04-12,2010,4,2010-04,3492,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,3496,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,3500,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,1,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,5,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,9,0.99,1,0.99
+108,47,Lucas,Mancini,Italy,Italy,2010-04-13,2010,4,2010-04,13,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,19,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,25,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,31,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,37,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,43,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,49,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,55,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,61,0.99,1,0.99
+109,53,Phil,Hughes,United Kingdom,United Kingdom,2010-04-16,2010,4,2010-04,67,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,76,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,85,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,94,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,103,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,112,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,121,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,130,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,139,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,148,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,157,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,166,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,175,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,184,0.99,1,0.99
+110,3,François,Tremblay,Canada,Canada,2010-04-21,2010,4,2010-04,193,0.99,1,0.99
+111,17,Jack,Smith,USA,USA,2010-04-29,2010,4,2010-04,207,0.99,1,0.99
+112,18,Michelle,Brooks,USA,USA,2010-05-12,2010,5,2010-05,208,0.99,1,0.99
+112,18,Michelle,Brooks,USA,USA,2010-05-12,2010,5,2010-05,209,0.99,1,0.99
+113,20,Dan,Miller,USA,USA,2010-05-12,2010,5,2010-05,211,0.99,1,0.99
+113,20,Dan,Miller,USA,USA,2010-05-12,2010,5,2010-05,213,0.99,1,0.99
+114,22,Heather,Leacock,USA,USA,2010-05-13,2010,5,2010-05,215,0.99,1,0.99
+114,22,Heather,Leacock,USA,USA,2010-05-13,2010,5,2010-05,217,0.99,1,0.99
+114,22,Heather,Leacock,USA,USA,2010-05-13,2010,5,2010-05,219,0.99,1,0.99
+114,22,Heather,Leacock,USA,USA,2010-05-13,2010,5,2010-05,221,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,225,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,229,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,233,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,237,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,241,0.99,1,0.99
+115,26,Richard,Cunningham,USA,USA,2010-05-14,2010,5,2010-05,245,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,251,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,257,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,263,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,269,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,275,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,281,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,287,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,293,0.99,1,0.99
+116,32,Aaron,Mitchell,Canada,Canada,2010-05-17,2010,5,2010-05,299,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,308,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,317,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,326,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,335,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,344,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,353,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,362,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,371,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,380,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,389,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,398,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,407,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,416,0.99,1,0.99
+117,41,Marc,Dubois,France,France,2010-05-22,2010,5,2010-05,425,0.99,1,0.99
+118,55,Mark,Taylor,Australia,Australia,2010-05-30,2010,5,2010-05,439,0.99,1,0.99
+119,56,Diego,Gutiérrez,Argentina,Argentina,2010-06-12,2010,6,2010-06,440,0.99,1,0.99
+119,56,Diego,Gutiérrez,Argentina,Argentina,2010-06-12,2010,6,2010-06,441,0.99,1,0.99
+120,58,Manoj,Pareek,India,India,2010-06-12,2010,6,2010-06,443,0.99,1,0.99
+120,58,Manoj,Pareek,India,India,2010-06-12,2010,6,2010-06,445,0.99,1,0.99
+121,1,Luís,Gonçalves,Brazil,Brazil,2010-06-13,2010,6,2010-06,447,0.99,1,0.99
+121,1,Luís,Gonçalves,Brazil,Brazil,2010-06-13,2010,6,2010-06,449,0.99,1,0.99
+121,1,Luís,Gonçalves,Brazil,Brazil,2010-06-13,2010,6,2010-06,451,0.99,1,0.99
+121,1,Luís,Gonçalves,Brazil,Brazil,2010-06-13,2010,6,2010-06,453,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,457,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,461,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,465,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,469,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,473,0.99,1,0.99
+122,5,František,Wichterlová,Czech Republic,Czech Republic,2010-06-14,2010,6,2010-06,477,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,483,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,489,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,495,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,501,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,507,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,513,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,519,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,525,0.99,1,0.99
+123,11,Alexandre,Rocha,Brazil,Brazil,2010-06-17,2010,6,2010-06,531,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,540,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,549,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,558,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,567,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,576,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,585,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,594,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,603,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,612,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,621,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,630,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,639,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,648,0.99,1,0.99
+124,20,Dan,Miller,USA,USA,2010-06-22,2010,6,2010-06,657,0.99,1,0.99
+125,34,João,Fernandes,Portugal,Portugal,2010-06-30,2010,6,2010-06,671,0.99,1,0.99
+126,35,Madalena,Sampaio,Portugal,Portugal,2010-07-13,2010,7,2010-07,672,0.99,1,0.99
+126,35,Madalena,Sampaio,Portugal,Portugal,2010-07-13,2010,7,2010-07,673,0.99,1,0.99
+127,37,Fynn,Zimmermann,Germany,Germany,2010-07-13,2010,7,2010-07,675,0.99,1,0.99
+127,37,Fynn,Zimmermann,Germany,Germany,2010-07-13,2010,7,2010-07,677,0.99,1,0.99
+128,39,Camille,Bernard,France,France,2010-07-14,2010,7,2010-07,679,0.99,1,0.99
+128,39,Camille,Bernard,France,France,2010-07-14,2010,7,2010-07,681,0.99,1,0.99
+128,39,Camille,Bernard,France,France,2010-07-14,2010,7,2010-07,683,0.99,1,0.99
+128,39,Camille,Bernard,France,France,2010-07-14,2010,7,2010-07,685,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,689,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,693,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,697,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,701,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,705,0.99,1,0.99
+129,43,Isabelle,Mercier,France,France,2010-07-15,2010,7,2010-07,709,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,715,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,721,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,727,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,733,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,739,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,745,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,751,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,757,0.99,1,0.99
+130,49,Stanisław,Wójcik,Poland,Poland,2010-07-18,2010,7,2010-07,763,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,772,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,781,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,790,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,799,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,808,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,817,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,826,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,835,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,844,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,853,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,862,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,871,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,880,0.99,1,0.99
+131,58,Manoj,Pareek,India,India,2010-07-23,2010,7,2010-07,889,0.99,1,0.99
+132,13,Fernanda,Ramos,Brazil,Brazil,2010-07-31,2010,7,2010-07,903,0.99,1,0.99
+133,14,Mark,Philips,Canada,Canada,2010-08-13,2010,8,2010-08,904,0.99,1,0.99
+133,14,Mark,Philips,Canada,Canada,2010-08-13,2010,8,2010-08,905,0.99,1,0.99
+134,16,Frank,Harris,USA,USA,2010-08-13,2010,8,2010-08,907,0.99,1,0.99
+134,16,Frank,Harris,USA,USA,2010-08-13,2010,8,2010-08,909,0.99,1,0.99
+135,18,Michelle,Brooks,USA,USA,2010-08-14,2010,8,2010-08,911,0.99,1,0.99
+135,18,Michelle,Brooks,USA,USA,2010-08-14,2010,8,2010-08,913,0.99,1,0.99
+135,18,Michelle,Brooks,USA,USA,2010-08-14,2010,8,2010-08,915,0.99,1,0.99
+135,18,Michelle,Brooks,USA,USA,2010-08-14,2010,8,2010-08,917,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,921,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,925,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,929,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,933,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,937,0.99,1,0.99
+136,22,Heather,Leacock,USA,USA,2010-08-15,2010,8,2010-08,941,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,947,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,953,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,959,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,965,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,971,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,977,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,983,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,989,0.99,1,0.99
+137,28,Julia,Barnett,USA,USA,2010-08-18,2010,8,2010-08,995,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1004,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1013,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1022,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1031,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1040,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1049,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1058,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1067,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1076,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1085,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1094,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1103,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1112,0.99,1,0.99
+138,37,Fynn,Zimmermann,Germany,Germany,2010-08-23,2010,8,2010-08,1121,0.99,1,0.99
+139,51,Joakim,Johansson,Sweden,Sweden,2010-08-31,2010,8,2010-08,1135,0.99,1,0.99
+140,52,Emma,Jones,United Kingdom,United Kingdom,2010-09-13,2010,9,2010-09,1136,0.99,1,0.99
+140,52,Emma,Jones,United Kingdom,United Kingdom,2010-09-13,2010,9,2010-09,1137,0.99,1,0.99
+141,54,Steve,Murray,United Kingdom,United Kingdom,2010-09-13,2010,9,2010-09,1139,0.99,1,0.99
+141,54,Steve,Murray,United Kingdom,United Kingdom,2010-09-13,2010,9,2010-09,1141,0.99,1,0.99
+142,56,Diego,Gutiérrez,Argentina,Argentina,2010-09-14,2010,9,2010-09,1143,0.99,1,0.99
+142,56,Diego,Gutiérrez,Argentina,Argentina,2010-09-14,2010,9,2010-09,1145,0.99,1,0.99
+142,56,Diego,Gutiérrez,Argentina,Argentina,2010-09-14,2010,9,2010-09,1147,0.99,1,0.99
+142,56,Diego,Gutiérrez,Argentina,Argentina,2010-09-14,2010,9,2010-09,1149,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1153,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1157,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1161,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1165,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1169,0.99,1,0.99
+143,1,Luís,Gonçalves,Brazil,Brazil,2010-09-15,2010,9,2010-09,1173,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1179,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1185,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1191,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1197,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1203,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1209,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1215,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1221,0.99,1,0.99
+144,7,Astrid,Gruber,Austria,Austria,2010-09-18,2010,9,2010-09,1227,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1236,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1245,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1254,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1263,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1272,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1281,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1290,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1299,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1308,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1317,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1326,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1335,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1344,0.99,1,0.99
+145,16,Frank,Harris,USA,USA,2010-09-23,2010,9,2010-09,1353,0.99,1,0.99
+146,30,Edward,Francis,Canada,Canada,2010-10-01,2010,10,2010-10,1367,0.99,1,0.99
+147,31,Martha,Silk,Canada,Canada,2010-10-14,2010,10,2010-10,1368,0.99,1,0.99
+147,31,Martha,Silk,Canada,Canada,2010-10-14,2010,10,2010-10,1369,0.99,1,0.99
+148,33,Ellie,Sullivan,Canada,Canada,2010-10-14,2010,10,2010-10,1371,0.99,1,0.99
+148,33,Ellie,Sullivan,Canada,Canada,2010-10-14,2010,10,2010-10,1373,0.99,1,0.99
+149,35,Madalena,Sampaio,Portugal,Portugal,2010-10-15,2010,10,2010-10,1375,0.99,1,0.99
+149,35,Madalena,Sampaio,Portugal,Portugal,2010-10-15,2010,10,2010-10,1377,0.99,1,0.99
+149,35,Madalena,Sampaio,Portugal,Portugal,2010-10-15,2010,10,2010-10,1379,0.99,1,0.99
+149,35,Madalena,Sampaio,Portugal,Portugal,2010-10-15,2010,10,2010-10,1381,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1385,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1389,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1393,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1397,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1401,0.99,1,0.99
+150,39,Camille,Bernard,France,France,2010-10-16,2010,10,2010-10,1405,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1411,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1417,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1423,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1429,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1435,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1441,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1447,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1453,0.99,1,0.99
+151,45,Ladislav,Kovács,Hungary,Hungary,2010-10-19,2010,10,2010-10,1459,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1468,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1477,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1486,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1495,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1504,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1513,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1522,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1531,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1540,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1549,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1558,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1567,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1576,0.99,1,0.99
+152,54,Steve,Murray,United Kingdom,United Kingdom,2010-10-24,2010,10,2010-10,1585,0.99,1,0.99
+153,9,Kara,Nielsen,Denmark,Denmark,2010-11-01,2010,11,2010-11,1599,0.99,1,0.99
+154,10,Eduardo,Martins,Brazil,Brazil,2010-11-14,2010,11,2010-11,1600,0.99,1,0.99
+154,10,Eduardo,Martins,Brazil,Brazil,2010-11-14,2010,11,2010-11,1601,0.99,1,0.99
+155,12,Roberto,Almeida,Brazil,Brazil,2010-11-14,2010,11,2010-11,1603,0.99,1,0.99
+155,12,Roberto,Almeida,Brazil,Brazil,2010-11-14,2010,11,2010-11,1605,0.99,1,0.99
+156,14,Mark,Philips,Canada,Canada,2010-11-15,2010,11,2010-11,1607,0.99,1,0.99
+156,14,Mark,Philips,Canada,Canada,2010-11-15,2010,11,2010-11,1609,0.99,1,0.99
+156,14,Mark,Philips,Canada,Canada,2010-11-15,2010,11,2010-11,1611,0.99,1,0.99
+156,14,Mark,Philips,Canada,Canada,2010-11-15,2010,11,2010-11,1613,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1617,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1621,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1625,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1629,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1633,0.99,1,0.99
+157,18,Michelle,Brooks,USA,USA,2010-11-16,2010,11,2010-11,1637,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1643,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1649,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1655,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1661,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1667,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1673,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1679,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1685,0.99,1,0.99
+158,24,Frank,Ralston,USA,USA,2010-11-19,2010,11,2010-11,1691,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1700,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1709,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1718,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1727,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1736,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1745,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1754,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1763,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1772,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1781,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1790,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1799,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1808,0.99,1,0.99
+159,33,Ellie,Sullivan,Canada,Canada,2010-11-24,2010,11,2010-11,1817,0.99,1,0.99
+160,47,Lucas,Mancini,Italy,Italy,2010-12-02,2010,12,2010-12,1831,0.99,1,0.99
+161,48,Johannes,Van der Berg,Netherlands,Netherlands,2010-12-15,2010,12,2010-12,1832,0.99,1,0.99
+161,48,Johannes,Van der Berg,Netherlands,Netherlands,2010-12-15,2010,12,2010-12,1833,0.99,1,0.99
+162,50,Enrique,Muñoz,Spain,Spain,2010-12-15,2010,12,2010-12,1835,0.99,1,0.99
+162,50,Enrique,Muñoz,Spain,Spain,2010-12-15,2010,12,2010-12,1837,0.99,1,0.99
+163,52,Emma,Jones,United Kingdom,United Kingdom,2010-12-16,2010,12,2010-12,1839,0.99,1,0.99
+163,52,Emma,Jones,United Kingdom,United Kingdom,2010-12-16,2010,12,2010-12,1841,0.99,1,0.99
+163,52,Emma,Jones,United Kingdom,United Kingdom,2010-12-16,2010,12,2010-12,1843,0.99,1,0.99
+163,52,Emma,Jones,United Kingdom,United Kingdom,2010-12-16,2010,12,2010-12,1845,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1849,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1853,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1857,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1861,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1865,0.99,1,0.99
+164,56,Diego,Gutiérrez,Argentina,Argentina,2010-12-17,2010,12,2010-12,1869,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1875,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1881,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1887,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1893,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1899,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1905,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1911,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1917,0.99,1,0.99
+165,3,François,Tremblay,Canada,Canada,2010-12-20,2010,12,2010-12,1923,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1932,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1941,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1950,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1959,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1968,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1977,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1986,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,1995,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2004,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2013,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2022,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2031,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2040,0.99,1,0.99
+166,12,Roberto,Almeida,Brazil,Brazil,2010-12-25,2010,12,2010-12,2049,0.99,1,0.99
+167,26,Richard,Cunningham,USA,USA,2011-01-02,2011,1,2011-01,2063,0.99,1,0.99
+168,27,Patrick,Gray,USA,USA,2011-01-15,2011,1,2011-01,2064,0.99,1,0.99
+168,27,Patrick,Gray,USA,USA,2011-01-15,2011,1,2011-01,2065,0.99,1,0.99
+169,29,Robert,Brown,Canada,Canada,2011-01-15,2011,1,2011-01,2067,0.99,1,0.99
+169,29,Robert,Brown,Canada,Canada,2011-01-15,2011,1,2011-01,2069,0.99,1,0.99
+170,31,Martha,Silk,Canada,Canada,2011-01-16,2011,1,2011-01,2071,0.99,1,0.99
+170,31,Martha,Silk,Canada,Canada,2011-01-16,2011,1,2011-01,2073,0.99,1,0.99
+170,31,Martha,Silk,Canada,Canada,2011-01-16,2011,1,2011-01,2075,0.99,1,0.99
+170,31,Martha,Silk,Canada,Canada,2011-01-16,2011,1,2011-01,2077,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2081,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2085,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2089,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2093,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2097,0.99,1,0.99
+171,35,Madalena,Sampaio,Portugal,Portugal,2011-01-17,2011,1,2011-01,2101,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2107,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2113,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2119,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2125,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2131,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2137,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2143,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2149,0.99,1,0.99
+172,41,Marc,Dubois,France,France,2011-01-20,2011,1,2011-01,2155,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2164,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2173,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2182,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2191,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2200,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2209,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2218,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2227,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2236,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2245,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2254,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2263,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2272,0.99,1,0.99
+173,50,Enrique,Muñoz,Spain,Spain,2011-01-25,2011,1,2011-01,2281,0.99,1,0.99
+174,5,František,Wichterlová,Czech Republic,Czech Republic,2011-02-02,2011,2,2011-02,2295,0.99,1,0.99
+175,6,Helena,Holý,Czech Republic,Czech Republic,2011-02-15,2011,2,2011-02,2296,0.99,1,0.99
+175,6,Helena,Holý,Czech Republic,Czech Republic,2011-02-15,2011,2,2011-02,2297,0.99,1,0.99
+176,8,Daan,Peeters,Belgium,Belgium,2011-02-15,2011,2,2011-02,2299,0.99,1,0.99
+176,8,Daan,Peeters,Belgium,Belgium,2011-02-15,2011,2,2011-02,2301,0.99,1,0.99
+177,10,Eduardo,Martins,Brazil,Brazil,2011-02-16,2011,2,2011-02,2303,0.99,1,0.99
+177,10,Eduardo,Martins,Brazil,Brazil,2011-02-16,2011,2,2011-02,2305,0.99,1,0.99
+177,10,Eduardo,Martins,Brazil,Brazil,2011-02-16,2011,2,2011-02,2307,0.99,1,0.99
+177,10,Eduardo,Martins,Brazil,Brazil,2011-02-16,2011,2,2011-02,2309,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2313,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2317,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2321,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2325,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2329,0.99,1,0.99
+178,14,Mark,Philips,Canada,Canada,2011-02-17,2011,2,2011-02,2333,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2339,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2345,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2351,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2357,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2363,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2369,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2375,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2381,0.99,1,0.99
+179,20,Dan,Miller,USA,USA,2011-02-20,2011,2,2011-02,2387,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2396,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2405,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2414,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2423,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2432,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2441,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2450,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2459,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2468,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2477,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2486,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2495,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2504,0.99,1,0.99
+180,29,Robert,Brown,Canada,Canada,2011-02-25,2011,2,2011-02,2513,0.99,1,0.99
+181,43,Isabelle,Mercier,France,France,2011-03-05,2011,3,2011-03,2527,0.99,1,0.99
+182,44,Terhi,Hämäläinen,Finland,Finland,2011-03-18,2011,3,2011-03,2528,0.99,1,0.99
+182,44,Terhi,Hämäläinen,Finland,Finland,2011-03-18,2011,3,2011-03,2529,0.99,1,0.99
+183,46,Hugh,O'Reilly,Ireland,Ireland,2011-03-18,2011,3,2011-03,2531,0.99,1,0.99
+183,46,Hugh,O'Reilly,Ireland,Ireland,2011-03-18,2011,3,2011-03,2533,0.99,1,0.99
+184,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-03-19,2011,3,2011-03,2535,0.99,1,0.99
+184,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-03-19,2011,3,2011-03,2537,0.99,1,0.99
+184,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-03-19,2011,3,2011-03,2539,0.99,1,0.99
+184,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-03-19,2011,3,2011-03,2541,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2545,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2549,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2553,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2557,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2561,0.99,1,0.99
+185,52,Emma,Jones,United Kingdom,United Kingdom,2011-03-20,2011,3,2011-03,2565,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2571,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2577,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2583,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2589,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2595,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2601,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2607,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2613,0.99,1,0.99
+186,58,Manoj,Pareek,India,India,2011-03-23,2011,3,2011-03,2619,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2628,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2637,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2646,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2655,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2664,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2673,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2682,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2691,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2700,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2709,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2718,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2727,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2736,0.99,1,0.99
+187,8,Daan,Peeters,Belgium,Belgium,2011-03-28,2011,3,2011-03,2745,0.99,1,0.99
+188,22,Heather,Leacock,USA,USA,2011-04-05,2011,4,2011-04,2759,0.99,1,0.99
+189,23,John,Gordon,USA,USA,2011-04-18,2011,4,2011-04,2760,0.99,1,0.99
+189,23,John,Gordon,USA,USA,2011-04-18,2011,4,2011-04,2761,0.99,1,0.99
+190,25,Victor,Stevens,USA,USA,2011-04-18,2011,4,2011-04,2763,0.99,1,0.99
+190,25,Victor,Stevens,USA,USA,2011-04-18,2011,4,2011-04,2765,0.99,1,0.99
+191,27,Patrick,Gray,USA,USA,2011-04-19,2011,4,2011-04,2767,0.99,1,0.99
+191,27,Patrick,Gray,USA,USA,2011-04-19,2011,4,2011-04,2769,0.99,1,0.99
+191,27,Patrick,Gray,USA,USA,2011-04-19,2011,4,2011-04,2771,0.99,1,0.99
+191,27,Patrick,Gray,USA,USA,2011-04-19,2011,4,2011-04,2773,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2777,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2781,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2785,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2789,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2793,0.99,1,0.99
+192,31,Martha,Silk,Canada,Canada,2011-04-20,2011,4,2011-04,2797,0.99,1,0.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2803,0.99,1,0.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2809,0.99,1,0.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2815,0.99,1,0.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2821,1.99,1,1.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2827,1.99,1,1.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2833,1.99,1,1.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2839,1.99,1,1.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2845,1.99,1,1.99
+193,37,Fynn,Zimmermann,Germany,Germany,2011-04-23,2011,4,2011-04,2851,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2860,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2869,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2878,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2887,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2896,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2905,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2914,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2923,1.99,1,1.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2932,0.99,1,0.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2941,0.99,1,0.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2950,0.99,1,0.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2959,0.99,1,0.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2968,0.99,1,0.99
+194,46,Hugh,O'Reilly,Ireland,Ireland,2011-04-28,2011,4,2011-04,2977,0.99,1,0.99
+195,1,Luís,Gonçalves,Brazil,Brazil,2011-05-06,2011,5,2011-05,2991,0.99,1,0.99
+196,2,Leonie,Köhler,Germany,Germany,2011-05-19,2011,5,2011-05,2992,0.99,1,0.99
+196,2,Leonie,Köhler,Germany,Germany,2011-05-19,2011,5,2011-05,2993,0.99,1,0.99
+197,4,Bjørn,Hansen,Norway,Norway,2011-05-19,2011,5,2011-05,2995,0.99,1,0.99
+197,4,Bjørn,Hansen,Norway,Norway,2011-05-19,2011,5,2011-05,2997,0.99,1,0.99
+198,6,Helena,Holý,Czech Republic,Czech Republic,2011-05-20,2011,5,2011-05,2999,0.99,1,0.99
+198,6,Helena,Holý,Czech Republic,Czech Republic,2011-05-20,2011,5,2011-05,3001,0.99,1,0.99
+198,6,Helena,Holý,Czech Republic,Czech Republic,2011-05-20,2011,5,2011-05,3003,0.99,1,0.99
+198,6,Helena,Holý,Czech Republic,Czech Republic,2011-05-20,2011,5,2011-05,3005,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3009,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3013,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3017,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3021,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3025,0.99,1,0.99
+199,10,Eduardo,Martins,Brazil,Brazil,2011-05-21,2011,5,2011-05,3029,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3035,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3041,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3047,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3053,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3059,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3065,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3071,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3077,0.99,1,0.99
+200,16,Frank,Harris,USA,USA,2011-05-24,2011,5,2011-05,3083,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3092,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3101,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3110,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3119,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3128,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3137,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3146,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3155,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3164,0.99,1,0.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3173,1.99,1,1.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3182,1.99,1,1.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3191,1.99,1,1.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3200,1.99,1,1.99
+201,25,Victor,Stevens,USA,USA,2011-05-29,2011,5,2011-05,3209,1.99,1,1.99
+202,39,Camille,Bernard,France,France,2011-06-06,2011,6,2011-06,3223,1.99,1,1.99
+203,40,Dominique,Lefebvre,France,France,2011-06-19,2011,6,2011-06,3224,1.99,1,1.99
+203,40,Dominique,Lefebvre,France,France,2011-06-19,2011,6,2011-06,3225,0.99,1,0.99
+204,42,Wyatt,Girard,France,France,2011-06-19,2011,6,2011-06,3227,1.99,1,1.99
+204,42,Wyatt,Girard,France,France,2011-06-19,2011,6,2011-06,3229,1.99,1,1.99
+205,44,Terhi,Hämäläinen,Finland,Finland,2011-06-20,2011,6,2011-06,3231,1.99,1,1.99
+205,44,Terhi,Hämäläinen,Finland,Finland,2011-06-20,2011,6,2011-06,3233,1.99,1,1.99
+205,44,Terhi,Hämäläinen,Finland,Finland,2011-06-20,2011,6,2011-06,3235,1.99,1,1.99
+205,44,Terhi,Hämäläinen,Finland,Finland,2011-06-20,2011,6,2011-06,3237,1.99,1,1.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3241,1.99,1,1.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3245,1.99,1,1.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3249,1.99,1,1.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3253,0.99,1,0.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3257,0.99,1,0.99
+206,48,Johannes,Van der Berg,Netherlands,Netherlands,2011-06-21,2011,6,2011-06,3261,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3267,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3273,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3279,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3285,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3291,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3297,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3303,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3309,0.99,1,0.99
+207,54,Steve,Murray,United Kingdom,United Kingdom,2011-06-24,2011,6,2011-06,3315,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3324,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3333,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3342,1.99,1,1.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3351,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3360,1.99,1,1.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3369,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3378,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3387,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3396,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3405,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3414,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3423,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3432,0.99,1,0.99
+208,4,Bjørn,Hansen,Norway,Norway,2011-06-29,2011,6,2011-06,3441,0.99,1,0.99
+209,18,Michelle,Brooks,USA,USA,2011-07-07,2011,7,2011-07,3455,0.99,1,0.99
+210,19,Tim,Goyer,USA,USA,2011-07-20,2011,7,2011-07,3456,0.99,1,0.99
+210,19,Tim,Goyer,USA,USA,2011-07-20,2011,7,2011-07,3457,0.99,1,0.99
+211,21,Kathy,Chase,USA,USA,2011-07-20,2011,7,2011-07,3459,0.99,1,0.99
+211,21,Kathy,Chase,USA,USA,2011-07-20,2011,7,2011-07,3461,0.99,1,0.99
+212,23,John,Gordon,USA,USA,2011-07-21,2011,7,2011-07,3463,0.99,1,0.99
+212,23,John,Gordon,USA,USA,2011-07-21,2011,7,2011-07,3465,0.99,1,0.99
+212,23,John,Gordon,USA,USA,2011-07-21,2011,7,2011-07,3467,0.99,1,0.99
+212,23,John,Gordon,USA,USA,2011-07-21,2011,7,2011-07,3469,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3473,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3477,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3481,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3485,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3489,0.99,1,0.99
+213,27,Patrick,Gray,USA,USA,2011-07-22,2011,7,2011-07,3493,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,3499,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,2,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,8,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,14,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,20,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,26,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,32,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,38,0.99,1,0.99
+214,33,Ellie,Sullivan,Canada,Canada,2011-07-25,2011,7,2011-07,44,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,53,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,62,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,71,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,80,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,89,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,98,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,107,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,116,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,125,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,134,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,143,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,152,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,161,0.99,1,0.99
+215,42,Wyatt,Girard,France,France,2011-07-30,2011,7,2011-07,170,0.99,1,0.99
+216,56,Diego,Gutiérrez,Argentina,Argentina,2011-08-07,2011,8,2011-08,184,0.99,1,0.99
+217,57,Luis,Rojas,Chile,Chile,2011-08-20,2011,8,2011-08,185,0.99,1,0.99
+217,57,Luis,Rojas,Chile,Chile,2011-08-20,2011,8,2011-08,186,0.99,1,0.99
+218,59,Puja,Srivastava,India,India,2011-08-20,2011,8,2011-08,188,0.99,1,0.99
+218,59,Puja,Srivastava,India,India,2011-08-20,2011,8,2011-08,190,0.99,1,0.99
+219,2,Leonie,Köhler,Germany,Germany,2011-08-21,2011,8,2011-08,192,0.99,1,0.99
+219,2,Leonie,Köhler,Germany,Germany,2011-08-21,2011,8,2011-08,194,0.99,1,0.99
+219,2,Leonie,Köhler,Germany,Germany,2011-08-21,2011,8,2011-08,196,0.99,1,0.99
+219,2,Leonie,Köhler,Germany,Germany,2011-08-21,2011,8,2011-08,198,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,202,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,206,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,210,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,214,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,218,0.99,1,0.99
+220,6,Helena,Holý,Czech Republic,Czech Republic,2011-08-22,2011,8,2011-08,222,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,228,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,234,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,240,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,246,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,252,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,258,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,264,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,270,0.99,1,0.99
+221,12,Roberto,Almeida,Brazil,Brazil,2011-08-25,2011,8,2011-08,276,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,285,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,294,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,303,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,312,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,321,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,330,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,339,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,348,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,357,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,366,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,375,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,384,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,393,0.99,1,0.99
+222,21,Kathy,Chase,USA,USA,2011-08-30,2011,8,2011-08,402,0.99,1,0.99
+223,35,Madalena,Sampaio,Portugal,Portugal,2011-09-07,2011,9,2011-09,416,0.99,1,0.99
+224,36,Hannah,Schneider,Germany,Germany,2011-09-20,2011,9,2011-09,417,0.99,1,0.99
+224,36,Hannah,Schneider,Germany,Germany,2011-09-20,2011,9,2011-09,418,0.99,1,0.99
+225,38,Niklas,Schröder,Germany,Germany,2011-09-20,2011,9,2011-09,420,0.99,1,0.99
+225,38,Niklas,Schröder,Germany,Germany,2011-09-20,2011,9,2011-09,422,0.99,1,0.99
+226,40,Dominique,Lefebvre,France,France,2011-09-21,2011,9,2011-09,424,0.99,1,0.99
+226,40,Dominique,Lefebvre,France,France,2011-09-21,2011,9,2011-09,426,0.99,1,0.99
+226,40,Dominique,Lefebvre,France,France,2011-09-21,2011,9,2011-09,428,0.99,1,0.99
+226,40,Dominique,Lefebvre,France,France,2011-09-21,2011,9,2011-09,430,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,434,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,438,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,442,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,446,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,450,0.99,1,0.99
+227,44,Terhi,Hämäläinen,Finland,Finland,2011-09-22,2011,9,2011-09,454,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,460,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,466,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,472,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,478,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,484,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,490,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,496,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,502,0.99,1,0.99
+228,50,Enrique,Muñoz,Spain,Spain,2011-09-25,2011,9,2011-09,508,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,517,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,526,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,535,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,544,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,553,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,562,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,571,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,580,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,589,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,598,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,607,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,616,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,625,0.99,1,0.99
+229,59,Puja,Srivastava,India,India,2011-09-30,2011,9,2011-09,634,0.99,1,0.99
+230,14,Mark,Philips,Canada,Canada,2011-10-08,2011,10,2011-10,648,0.99,1,0.99
+231,15,Jennifer,Peterson,Canada,Canada,2011-10-21,2011,10,2011-10,649,0.99,1,0.99
+231,15,Jennifer,Peterson,Canada,Canada,2011-10-21,2011,10,2011-10,650,0.99,1,0.99
+232,17,Jack,Smith,USA,USA,2011-10-21,2011,10,2011-10,652,0.99,1,0.99
+232,17,Jack,Smith,USA,USA,2011-10-21,2011,10,2011-10,654,0.99,1,0.99
+233,19,Tim,Goyer,USA,USA,2011-10-22,2011,10,2011-10,656,0.99,1,0.99
+233,19,Tim,Goyer,USA,USA,2011-10-22,2011,10,2011-10,658,0.99,1,0.99
+233,19,Tim,Goyer,USA,USA,2011-10-22,2011,10,2011-10,660,0.99,1,0.99
+233,19,Tim,Goyer,USA,USA,2011-10-22,2011,10,2011-10,662,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,666,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,670,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,674,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,678,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,682,0.99,1,0.99
+234,23,John,Gordon,USA,USA,2011-10-23,2011,10,2011-10,686,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,692,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,698,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,704,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,710,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,716,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,722,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,728,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,734,0.99,1,0.99
+235,29,Robert,Brown,Canada,Canada,2011-10-26,2011,10,2011-10,740,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,749,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,758,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,767,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,776,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,785,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,794,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,803,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,812,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,821,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,830,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,839,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,848,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,857,0.99,1,0.99
+236,38,Niklas,Schröder,Germany,Germany,2011-10-31,2011,10,2011-10,866,0.99,1,0.99
+237,52,Emma,Jones,United Kingdom,United Kingdom,2011-11-08,2011,11,2011-11,880,0.99,1,0.99
+238,53,Phil,Hughes,United Kingdom,United Kingdom,2011-11-21,2011,11,2011-11,881,0.99,1,0.99
+238,53,Phil,Hughes,United Kingdom,United Kingdom,2011-11-21,2011,11,2011-11,882,0.99,1,0.99
+239,55,Mark,Taylor,Australia,Australia,2011-11-21,2011,11,2011-11,884,0.99,1,0.99
+239,55,Mark,Taylor,Australia,Australia,2011-11-21,2011,11,2011-11,886,0.99,1,0.99
+240,57,Luis,Rojas,Chile,Chile,2011-11-22,2011,11,2011-11,888,0.99,1,0.99
+240,57,Luis,Rojas,Chile,Chile,2011-11-22,2011,11,2011-11,890,0.99,1,0.99
+240,57,Luis,Rojas,Chile,Chile,2011-11-22,2011,11,2011-11,892,0.99,1,0.99
+240,57,Luis,Rojas,Chile,Chile,2011-11-22,2011,11,2011-11,894,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,898,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,902,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,906,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,910,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,914,0.99,1,0.99
+241,2,Leonie,Köhler,Germany,Germany,2011-11-23,2011,11,2011-11,918,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,924,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,930,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,936,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,942,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,948,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,954,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,960,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,966,0.99,1,0.99
+242,8,Daan,Peeters,Belgium,Belgium,2011-11-26,2011,11,2011-11,972,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,981,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,990,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,999,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1008,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1017,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1026,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1035,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1044,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1053,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1062,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1071,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1080,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1089,0.99,1,0.99
+243,17,Jack,Smith,USA,USA,2011-12-01,2011,12,2011-12,1098,0.99,1,0.99
+244,31,Martha,Silk,Canada,Canada,2011-12-09,2011,12,2011-12,1112,0.99,1,0.99
+245,32,Aaron,Mitchell,Canada,Canada,2011-12-22,2011,12,2011-12,1113,0.99,1,0.99
+245,32,Aaron,Mitchell,Canada,Canada,2011-12-22,2011,12,2011-12,1114,0.99,1,0.99
+246,34,João,Fernandes,Portugal,Portugal,2011-12-22,2011,12,2011-12,1116,0.99,1,0.99
+246,34,João,Fernandes,Portugal,Portugal,2011-12-22,2011,12,2011-12,1118,0.99,1,0.99
+247,36,Hannah,Schneider,Germany,Germany,2011-12-23,2011,12,2011-12,1120,0.99,1,0.99
+247,36,Hannah,Schneider,Germany,Germany,2011-12-23,2011,12,2011-12,1122,0.99,1,0.99
+247,36,Hannah,Schneider,Germany,Germany,2011-12-23,2011,12,2011-12,1124,0.99,1,0.99
+247,36,Hannah,Schneider,Germany,Germany,2011-12-23,2011,12,2011-12,1126,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1130,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1134,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1138,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1142,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1146,0.99,1,0.99
+248,40,Dominique,Lefebvre,France,France,2011-12-24,2011,12,2011-12,1150,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1156,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1162,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1168,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1174,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1180,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1186,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1192,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1198,0.99,1,0.99
+249,46,Hugh,O'Reilly,Ireland,Ireland,2011-12-27,2011,12,2011-12,1204,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1213,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1222,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1231,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1240,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1249,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1258,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1267,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1276,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1285,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1294,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1303,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1312,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1321,0.99,1,0.99
+250,55,Mark,Taylor,Australia,Australia,2012-01-01,2012,1,2012-01,1330,0.99,1,0.99
+251,10,Eduardo,Martins,Brazil,Brazil,2012-01-09,2012,1,2012-01,1344,0.99,1,0.99
+252,11,Alexandre,Rocha,Brazil,Brazil,2012-01-22,2012,1,2012-01,1345,0.99,1,0.99
+252,11,Alexandre,Rocha,Brazil,Brazil,2012-01-22,2012,1,2012-01,1346,0.99,1,0.99
+253,13,Fernanda,Ramos,Brazil,Brazil,2012-01-22,2012,1,2012-01,1348,0.99,1,0.99
+253,13,Fernanda,Ramos,Brazil,Brazil,2012-01-22,2012,1,2012-01,1350,0.99,1,0.99
+254,15,Jennifer,Peterson,Canada,Canada,2012-01-23,2012,1,2012-01,1352,0.99,1,0.99
+254,15,Jennifer,Peterson,Canada,Canada,2012-01-23,2012,1,2012-01,1354,0.99,1,0.99
+254,15,Jennifer,Peterson,Canada,Canada,2012-01-23,2012,1,2012-01,1356,0.99,1,0.99
+254,15,Jennifer,Peterson,Canada,Canada,2012-01-23,2012,1,2012-01,1358,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1362,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1366,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1370,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1374,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1378,0.99,1,0.99
+255,19,Tim,Goyer,USA,USA,2012-01-24,2012,1,2012-01,1382,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1388,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1394,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1400,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1406,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1412,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1418,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1424,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1430,0.99,1,0.99
+256,25,Victor,Stevens,USA,USA,2012-01-27,2012,1,2012-01,1436,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1445,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1454,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1463,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1472,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1481,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1490,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1499,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1508,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1517,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1526,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1535,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1544,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1553,0.99,1,0.99
+257,34,João,Fernandes,Portugal,Portugal,2012-02-01,2012,2,2012-02,1562,0.99,1,0.99
+258,48,Johannes,Van der Berg,Netherlands,Netherlands,2012-02-09,2012,2,2012-02,1576,0.99,1,0.99
+259,49,Stanisław,Wójcik,Poland,Poland,2012-02-22,2012,2,2012-02,1577,0.99,1,0.99
+259,49,Stanisław,Wójcik,Poland,Poland,2012-02-22,2012,2,2012-02,1578,0.99,1,0.99
+260,51,Joakim,Johansson,Sweden,Sweden,2012-02-22,2012,2,2012-02,1580,0.99,1,0.99
+260,51,Joakim,Johansson,Sweden,Sweden,2012-02-22,2012,2,2012-02,1582,0.99,1,0.99
+261,53,Phil,Hughes,United Kingdom,United Kingdom,2012-02-23,2012,2,2012-02,1584,0.99,1,0.99
+261,53,Phil,Hughes,United Kingdom,United Kingdom,2012-02-23,2012,2,2012-02,1586,0.99,1,0.99
+261,53,Phil,Hughes,United Kingdom,United Kingdom,2012-02-23,2012,2,2012-02,1588,0.99,1,0.99
+261,53,Phil,Hughes,United Kingdom,United Kingdom,2012-02-23,2012,2,2012-02,1590,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1594,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1598,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1602,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1606,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1610,0.99,1,0.99
+262,57,Luis,Rojas,Chile,Chile,2012-02-24,2012,2,2012-02,1614,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1620,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1626,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1632,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1638,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1644,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1650,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1656,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1662,0.99,1,0.99
+263,4,Bjørn,Hansen,Norway,Norway,2012-02-27,2012,2,2012-02,1668,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1677,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1686,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1695,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1704,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1713,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1722,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1731,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1740,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1749,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1758,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1767,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1776,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1785,0.99,1,0.99
+264,13,Fernanda,Ramos,Brazil,Brazil,2012-03-03,2012,3,2012-03,1794,0.99,1,0.99
+265,27,Patrick,Gray,USA,USA,2012-03-11,2012,3,2012-03,1808,0.99,1,0.99
+266,28,Julia,Barnett,USA,USA,2012-03-24,2012,3,2012-03,1809,0.99,1,0.99
+266,28,Julia,Barnett,USA,USA,2012-03-24,2012,3,2012-03,1810,0.99,1,0.99
+267,30,Edward,Francis,Canada,Canada,2012-03-24,2012,3,2012-03,1812,0.99,1,0.99
+267,30,Edward,Francis,Canada,Canada,2012-03-24,2012,3,2012-03,1814,0.99,1,0.99
+268,32,Aaron,Mitchell,Canada,Canada,2012-03-25,2012,3,2012-03,1816,0.99,1,0.99
+268,32,Aaron,Mitchell,Canada,Canada,2012-03-25,2012,3,2012-03,1818,0.99,1,0.99
+268,32,Aaron,Mitchell,Canada,Canada,2012-03-25,2012,3,2012-03,1820,0.99,1,0.99
+268,32,Aaron,Mitchell,Canada,Canada,2012-03-25,2012,3,2012-03,1822,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1826,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1830,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1834,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1838,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1842,0.99,1,0.99
+269,36,Hannah,Schneider,Germany,Germany,2012-03-26,2012,3,2012-03,1846,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1852,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1858,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1864,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1870,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1876,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1882,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1888,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1894,0.99,1,0.99
+270,42,Wyatt,Girard,France,France,2012-03-29,2012,3,2012-03,1900,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1909,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1918,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1927,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1936,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1945,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1954,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1963,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1972,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1981,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1990,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,1999,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,2008,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,2017,0.99,1,0.99
+271,51,Joakim,Johansson,Sweden,Sweden,2012-04-03,2012,4,2012-04,2026,0.99,1,0.99
+272,6,Helena,Holý,Czech Republic,Czech Republic,2012-04-11,2012,4,2012-04,2040,0.99,1,0.99
+273,7,Astrid,Gruber,Austria,Austria,2012-04-24,2012,4,2012-04,2041,0.99,1,0.99
+273,7,Astrid,Gruber,Austria,Austria,2012-04-24,2012,4,2012-04,2042,0.99,1,0.99
+274,9,Kara,Nielsen,Denmark,Denmark,2012-04-24,2012,4,2012-04,2044,0.99,1,0.99
+274,9,Kara,Nielsen,Denmark,Denmark,2012-04-24,2012,4,2012-04,2046,0.99,1,0.99
+275,11,Alexandre,Rocha,Brazil,Brazil,2012-04-25,2012,4,2012-04,2048,0.99,1,0.99
+275,11,Alexandre,Rocha,Brazil,Brazil,2012-04-25,2012,4,2012-04,2050,0.99,1,0.99
+275,11,Alexandre,Rocha,Brazil,Brazil,2012-04-25,2012,4,2012-04,2052,0.99,1,0.99
+275,11,Alexandre,Rocha,Brazil,Brazil,2012-04-25,2012,4,2012-04,2054,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2058,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2062,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2066,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2070,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2074,0.99,1,0.99
+276,15,Jennifer,Peterson,Canada,Canada,2012-04-26,2012,4,2012-04,2078,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2084,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2090,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2096,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2102,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2108,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2114,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2120,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2126,0.99,1,0.99
+277,21,Kathy,Chase,USA,USA,2012-04-29,2012,4,2012-04,2132,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2141,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2150,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2159,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2168,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2177,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2186,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2195,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2204,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2213,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2222,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2231,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2240,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2249,0.99,1,0.99
+278,30,Edward,Francis,Canada,Canada,2012-05-04,2012,5,2012-05,2258,0.99,1,0.99
+279,44,Terhi,Hämäläinen,Finland,Finland,2012-05-12,2012,5,2012-05,2272,0.99,1,0.99
+280,45,Ladislav,Kovács,Hungary,Hungary,2012-05-25,2012,5,2012-05,2273,0.99,1,0.99
+280,45,Ladislav,Kovács,Hungary,Hungary,2012-05-25,2012,5,2012-05,2274,0.99,1,0.99
+281,47,Lucas,Mancini,Italy,Italy,2012-05-25,2012,5,2012-05,2276,0.99,1,0.99
+281,47,Lucas,Mancini,Italy,Italy,2012-05-25,2012,5,2012-05,2278,0.99,1,0.99
+282,49,Stanisław,Wójcik,Poland,Poland,2012-05-26,2012,5,2012-05,2280,0.99,1,0.99
+282,49,Stanisław,Wójcik,Poland,Poland,2012-05-26,2012,5,2012-05,2282,0.99,1,0.99
+282,49,Stanisław,Wójcik,Poland,Poland,2012-05-26,2012,5,2012-05,2284,0.99,1,0.99
+282,49,Stanisław,Wójcik,Poland,Poland,2012-05-26,2012,5,2012-05,2286,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2290,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2294,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2298,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2302,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2306,0.99,1,0.99
+283,53,Phil,Hughes,United Kingdom,United Kingdom,2012-05-27,2012,5,2012-05,2310,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2316,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2322,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2328,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2334,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2340,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2346,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2352,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2358,0.99,1,0.99
+284,59,Puja,Srivastava,India,India,2012-05-30,2012,5,2012-05,2364,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2373,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2382,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2391,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2400,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2409,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2418,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2427,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2436,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2445,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2454,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2463,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2472,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2481,0.99,1,0.99
+285,9,Kara,Nielsen,Denmark,Denmark,2012-06-04,2012,6,2012-06,2490,0.99,1,0.99
+286,23,John,Gordon,USA,USA,2012-06-12,2012,6,2012-06,2504,0.99,1,0.99
+287,24,Frank,Ralston,USA,USA,2012-06-25,2012,6,2012-06,2505,0.99,1,0.99
+287,24,Frank,Ralston,USA,USA,2012-06-25,2012,6,2012-06,2506,0.99,1,0.99
+288,26,Richard,Cunningham,USA,USA,2012-06-25,2012,6,2012-06,2508,0.99,1,0.99
+288,26,Richard,Cunningham,USA,USA,2012-06-25,2012,6,2012-06,2510,0.99,1,0.99
+289,28,Julia,Barnett,USA,USA,2012-06-26,2012,6,2012-06,2512,0.99,1,0.99
+289,28,Julia,Barnett,USA,USA,2012-06-26,2012,6,2012-06,2514,0.99,1,0.99
+289,28,Julia,Barnett,USA,USA,2012-06-26,2012,6,2012-06,2516,0.99,1,0.99
+289,28,Julia,Barnett,USA,USA,2012-06-26,2012,6,2012-06,2518,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2522,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2526,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2530,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2534,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2538,0.99,1,0.99
+290,32,Aaron,Mitchell,Canada,Canada,2012-06-27,2012,6,2012-06,2542,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2548,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2554,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2560,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2566,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2572,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2578,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2584,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2590,0.99,1,0.99
+291,38,Niklas,Schröder,Germany,Germany,2012-06-30,2012,6,2012-06,2596,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2605,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2614,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2623,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2632,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2641,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2650,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2659,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2668,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2677,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2686,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2695,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2704,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2713,0.99,1,0.99
+292,47,Lucas,Mancini,Italy,Italy,2012-07-05,2012,7,2012-07,2722,0.99,1,0.99
+293,2,Leonie,Köhler,Germany,Germany,2012-07-13,2012,7,2012-07,2736,0.99,1,0.99
+294,3,François,Tremblay,Canada,Canada,2012-07-26,2012,7,2012-07,2737,0.99,1,0.99
+294,3,François,Tremblay,Canada,Canada,2012-07-26,2012,7,2012-07,2738,0.99,1,0.99
+295,5,František,Wichterlová,Czech Republic,Czech Republic,2012-07-26,2012,7,2012-07,2740,0.99,1,0.99
+295,5,František,Wichterlová,Czech Republic,Czech Republic,2012-07-26,2012,7,2012-07,2742,0.99,1,0.99
+296,7,Astrid,Gruber,Austria,Austria,2012-07-27,2012,7,2012-07,2744,0.99,1,0.99
+296,7,Astrid,Gruber,Austria,Austria,2012-07-27,2012,7,2012-07,2746,0.99,1,0.99
+296,7,Astrid,Gruber,Austria,Austria,2012-07-27,2012,7,2012-07,2748,0.99,1,0.99
+296,7,Astrid,Gruber,Austria,Austria,2012-07-27,2012,7,2012-07,2750,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2754,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2758,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2762,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2766,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2770,0.99,1,0.99
+297,11,Alexandre,Rocha,Brazil,Brazil,2012-07-28,2012,7,2012-07,2774,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2780,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2786,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2792,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2798,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2804,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2810,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2816,0.99,1,0.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2822,1.99,1,1.99
+298,17,Jack,Smith,USA,USA,2012-07-31,2012,7,2012-07,2828,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2837,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2846,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2855,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2864,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2873,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2882,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2891,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2900,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2909,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2918,1.99,1,1.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2927,0.99,1,0.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2936,0.99,1,0.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2945,0.99,1,0.99
+299,26,Richard,Cunningham,USA,USA,2012-08-05,2012,8,2012-08,2954,0.99,1,0.99
+300,40,Dominique,Lefebvre,France,France,2012-08-13,2012,8,2012-08,2968,0.99,1,0.99
+301,41,Marc,Dubois,France,France,2012-08-26,2012,8,2012-08,2969,0.99,1,0.99
+301,41,Marc,Dubois,France,France,2012-08-26,2012,8,2012-08,2970,0.99,1,0.99
+302,43,Isabelle,Mercier,France,France,2012-08-26,2012,8,2012-08,2972,0.99,1,0.99
+302,43,Isabelle,Mercier,France,France,2012-08-26,2012,8,2012-08,2974,0.99,1,0.99
+303,45,Ladislav,Kovács,Hungary,Hungary,2012-08-27,2012,8,2012-08,2976,0.99,1,0.99
+303,45,Ladislav,Kovács,Hungary,Hungary,2012-08-27,2012,8,2012-08,2978,0.99,1,0.99
+303,45,Ladislav,Kovács,Hungary,Hungary,2012-08-27,2012,8,2012-08,2980,0.99,1,0.99
+303,45,Ladislav,Kovács,Hungary,Hungary,2012-08-27,2012,8,2012-08,2982,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,2986,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,2990,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,2994,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,2998,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,3002,0.99,1,0.99
+304,49,Stanisław,Wójcik,Poland,Poland,2012-08-28,2012,8,2012-08,3006,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3012,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3018,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3024,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3030,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3036,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3042,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3048,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3054,0.99,1,0.99
+305,55,Mark,Taylor,Australia,Australia,2012-08-31,2012,8,2012-08,3060,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3069,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3078,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3087,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3096,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3105,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3114,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3123,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3132,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3141,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3150,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3159,0.99,1,0.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3168,1.99,1,1.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3177,1.99,1,1.99
+306,5,František,Wichterlová,Czech Republic,Czech Republic,2012-09-05,2012,9,2012-09,3186,1.99,1,1.99
+307,19,Tim,Goyer,USA,USA,2012-09-13,2012,9,2012-09,3200,1.99,1,1.99
+308,20,Dan,Miller,USA,USA,2012-09-26,2012,9,2012-09,3201,1.99,1,1.99
+308,20,Dan,Miller,USA,USA,2012-09-26,2012,9,2012-09,3202,1.99,1,1.99
+309,22,Heather,Leacock,USA,USA,2012-09-26,2012,9,2012-09,3204,1.99,1,1.99
+309,22,Heather,Leacock,USA,USA,2012-09-26,2012,9,2012-09,3206,1.99,1,1.99
+310,24,Frank,Ralston,USA,USA,2012-09-27,2012,9,2012-09,3208,1.99,1,1.99
+310,24,Frank,Ralston,USA,USA,2012-09-27,2012,9,2012-09,3210,1.99,1,1.99
+310,24,Frank,Ralston,USA,USA,2012-09-27,2012,9,2012-09,3212,1.99,1,1.99
+310,24,Frank,Ralston,USA,USA,2012-09-27,2012,9,2012-09,3214,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3218,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3222,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3226,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3230,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3234,1.99,1,1.99
+311,28,Julia,Barnett,USA,USA,2012-09-28,2012,9,2012-09,3238,1.99,1,1.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3244,1.99,1,1.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3250,1.99,1,1.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3256,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3262,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3268,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3274,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3280,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3286,0.99,1,0.99
+312,34,João,Fernandes,Portugal,Portugal,2012-10-01,2012,10,2012-10,3292,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3301,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3310,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3319,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3328,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3337,1.99,1,1.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3346,1.99,1,1.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3355,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3364,1.99,1,1.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3373,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3382,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3391,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3400,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3409,0.99,1,0.99
+313,43,Isabelle,Mercier,France,France,2012-10-06,2012,10,2012-10,3418,0.99,1,0.99
+314,57,Luis,Rojas,Chile,Chile,2012-10-14,2012,10,2012-10,3432,0.99,1,0.99
+315,58,Manoj,Pareek,India,India,2012-10-27,2012,10,2012-10,3433,0.99,1,0.99
+315,58,Manoj,Pareek,India,India,2012-10-27,2012,10,2012-10,3434,0.99,1,0.99
+316,1,Luís,Gonçalves,Brazil,Brazil,2012-10-27,2012,10,2012-10,3436,0.99,1,0.99
+316,1,Luís,Gonçalves,Brazil,Brazil,2012-10-27,2012,10,2012-10,3438,0.99,1,0.99
+317,3,François,Tremblay,Canada,Canada,2012-10-28,2012,10,2012-10,3440,0.99,1,0.99
+317,3,François,Tremblay,Canada,Canada,2012-10-28,2012,10,2012-10,3442,0.99,1,0.99
+317,3,François,Tremblay,Canada,Canada,2012-10-28,2012,10,2012-10,3444,0.99,1,0.99
+317,3,François,Tremblay,Canada,Canada,2012-10-28,2012,10,2012-10,3446,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3450,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3454,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3458,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3462,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3466,0.99,1,0.99
+318,7,Astrid,Gruber,Austria,Austria,2012-10-29,2012,10,2012-10,3470,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3476,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3482,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3488,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3494,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3500,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,3,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,9,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,15,0.99,1,0.99
+319,13,Fernanda,Ramos,Brazil,Brazil,2012-11-01,2012,11,2012-11,21,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,30,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,39,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,48,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,57,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,66,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,75,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,84,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,93,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,102,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,111,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,120,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,129,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,138,0.99,1,0.99
+320,22,Heather,Leacock,USA,USA,2012-11-06,2012,11,2012-11,147,0.99,1,0.99
+321,36,Hannah,Schneider,Germany,Germany,2012-11-14,2012,11,2012-11,161,0.99,1,0.99
+322,37,Fynn,Zimmermann,Germany,Germany,2012-11-27,2012,11,2012-11,162,0.99,1,0.99
+322,37,Fynn,Zimmermann,Germany,Germany,2012-11-27,2012,11,2012-11,163,0.99,1,0.99
+323,39,Camille,Bernard,France,France,2012-11-27,2012,11,2012-11,165,0.99,1,0.99
+323,39,Camille,Bernard,France,France,2012-11-27,2012,11,2012-11,167,0.99,1,0.99
+324,41,Marc,Dubois,France,France,2012-11-28,2012,11,2012-11,169,0.99,1,0.99
+324,41,Marc,Dubois,France,France,2012-11-28,2012,11,2012-11,171,0.99,1,0.99
+324,41,Marc,Dubois,France,France,2012-11-28,2012,11,2012-11,173,0.99,1,0.99
+324,41,Marc,Dubois,France,France,2012-11-28,2012,11,2012-11,175,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,179,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,183,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,187,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,191,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,195,0.99,1,0.99
+325,45,Ladislav,Kovács,Hungary,Hungary,2012-11-29,2012,11,2012-11,199,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,205,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,211,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,217,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,223,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,229,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,235,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,241,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,247,0.99,1,0.99
+326,51,Joakim,Johansson,Sweden,Sweden,2012-12-02,2012,12,2012-12,253,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,262,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,271,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,280,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,289,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,298,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,307,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,316,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,325,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,334,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,343,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,352,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,361,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,370,0.99,1,0.99
+327,1,Luís,Gonçalves,Brazil,Brazil,2012-12-07,2012,12,2012-12,379,0.99,1,0.99
+328,15,Jennifer,Peterson,Canada,Canada,2012-12-15,2012,12,2012-12,393,0.99,1,0.99
+329,16,Frank,Harris,USA,USA,2012-12-28,2012,12,2012-12,394,0.99,1,0.99
+329,16,Frank,Harris,USA,USA,2012-12-28,2012,12,2012-12,395,0.99,1,0.99
+330,18,Michelle,Brooks,USA,USA,2012-12-28,2012,12,2012-12,397,0.99,1,0.99
+330,18,Michelle,Brooks,USA,USA,2012-12-28,2012,12,2012-12,399,0.99,1,0.99
+331,20,Dan,Miller,USA,USA,2012-12-29,2012,12,2012-12,401,0.99,1,0.99
+331,20,Dan,Miller,USA,USA,2012-12-29,2012,12,2012-12,403,0.99,1,0.99
+331,20,Dan,Miller,USA,USA,2012-12-29,2012,12,2012-12,405,0.99,1,0.99
+331,20,Dan,Miller,USA,USA,2012-12-29,2012,12,2012-12,407,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,411,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,415,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,419,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,423,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,427,0.99,1,0.99
+332,24,Frank,Ralston,USA,USA,2012-12-30,2012,12,2012-12,431,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,437,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,443,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,449,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,455,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,461,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,467,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,473,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,479,0.99,1,0.99
+333,30,Edward,Francis,Canada,Canada,2013-01-02,2013,1,2013-01,485,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,494,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,503,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,512,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,521,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,530,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,539,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,548,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,557,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,566,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,575,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,584,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,593,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,602,0.99,1,0.99
+334,39,Camille,Bernard,France,France,2013-01-07,2013,1,2013-01,611,0.99,1,0.99
+335,53,Phil,Hughes,United Kingdom,United Kingdom,2013-01-15,2013,1,2013-01,625,0.99,1,0.99
+336,54,Steve,Murray,United Kingdom,United Kingdom,2013-01-28,2013,1,2013-01,626,0.99,1,0.99
+336,54,Steve,Murray,United Kingdom,United Kingdom,2013-01-28,2013,1,2013-01,627,0.99,1,0.99
+337,56,Diego,Gutiérrez,Argentina,Argentina,2013-01-28,2013,1,2013-01,629,0.99,1,0.99
+337,56,Diego,Gutiérrez,Argentina,Argentina,2013-01-28,2013,1,2013-01,631,0.99,1,0.99
+338,58,Manoj,Pareek,India,India,2013-01-29,2013,1,2013-01,633,0.99,1,0.99
+338,58,Manoj,Pareek,India,India,2013-01-29,2013,1,2013-01,635,0.99,1,0.99
+338,58,Manoj,Pareek,India,India,2013-01-29,2013,1,2013-01,637,0.99,1,0.99
+338,58,Manoj,Pareek,India,India,2013-01-29,2013,1,2013-01,639,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,643,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,647,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,651,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,655,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,659,0.99,1,0.99
+339,3,François,Tremblay,Canada,Canada,2013-01-30,2013,1,2013-01,663,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,669,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,675,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,681,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,687,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,693,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,699,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,705,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,711,0.99,1,0.99
+340,9,Kara,Nielsen,Denmark,Denmark,2013-02-02,2013,2,2013-02,717,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,726,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,735,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,744,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,753,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,762,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,771,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,780,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,789,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,798,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,807,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,816,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,825,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,834,0.99,1,0.99
+341,18,Michelle,Brooks,USA,USA,2013-02-07,2013,2,2013-02,843,0.99,1,0.99
+342,32,Aaron,Mitchell,Canada,Canada,2013-02-15,2013,2,2013-02,857,0.99,1,0.99
+343,33,Ellie,Sullivan,Canada,Canada,2013-02-28,2013,2,2013-02,858,0.99,1,0.99
+343,33,Ellie,Sullivan,Canada,Canada,2013-02-28,2013,2,2013-02,859,0.99,1,0.99
+344,35,Madalena,Sampaio,Portugal,Portugal,2013-02-28,2013,2,2013-02,861,0.99,1,0.99
+344,35,Madalena,Sampaio,Portugal,Portugal,2013-02-28,2013,2,2013-02,863,0.99,1,0.99
+345,37,Fynn,Zimmermann,Germany,Germany,2013-03-01,2013,3,2013-03,865,0.99,1,0.99
+345,37,Fynn,Zimmermann,Germany,Germany,2013-03-01,2013,3,2013-03,867,0.99,1,0.99
+345,37,Fynn,Zimmermann,Germany,Germany,2013-03-01,2013,3,2013-03,869,0.99,1,0.99
+345,37,Fynn,Zimmermann,Germany,Germany,2013-03-01,2013,3,2013-03,871,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,875,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,879,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,883,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,887,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,891,0.99,1,0.99
+346,41,Marc,Dubois,France,France,2013-03-02,2013,3,2013-03,895,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,901,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,907,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,913,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,919,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,925,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,931,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,937,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,943,0.99,1,0.99
+347,47,Lucas,Mancini,Italy,Italy,2013-03-05,2013,3,2013-03,949,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,958,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,967,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,976,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,985,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,994,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1003,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1012,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1021,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1030,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1039,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1048,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1057,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1066,0.99,1,0.99
+348,56,Diego,Gutiérrez,Argentina,Argentina,2013-03-10,2013,3,2013-03,1075,0.99,1,0.99
+349,11,Alexandre,Rocha,Brazil,Brazil,2013-03-18,2013,3,2013-03,1089,0.99,1,0.99
+350,12,Roberto,Almeida,Brazil,Brazil,2013-03-31,2013,3,2013-03,1090,0.99,1,0.99
+350,12,Roberto,Almeida,Brazil,Brazil,2013-03-31,2013,3,2013-03,1091,0.99,1,0.99
+351,14,Mark,Philips,Canada,Canada,2013-03-31,2013,3,2013-03,1093,0.99,1,0.99
+351,14,Mark,Philips,Canada,Canada,2013-03-31,2013,3,2013-03,1095,0.99,1,0.99
+352,16,Frank,Harris,USA,USA,2013-04-01,2013,4,2013-04,1097,0.99,1,0.99
+352,16,Frank,Harris,USA,USA,2013-04-01,2013,4,2013-04,1099,0.99,1,0.99
+352,16,Frank,Harris,USA,USA,2013-04-01,2013,4,2013-04,1101,0.99,1,0.99
+352,16,Frank,Harris,USA,USA,2013-04-01,2013,4,2013-04,1103,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1107,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1111,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1115,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1119,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1123,0.99,1,0.99
+353,20,Dan,Miller,USA,USA,2013-04-02,2013,4,2013-04,1127,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1133,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1139,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1145,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1151,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1157,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1163,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1169,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1175,0.99,1,0.99
+354,26,Richard,Cunningham,USA,USA,2013-04-05,2013,4,2013-04,1181,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1190,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1199,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1208,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1217,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1226,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1235,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1244,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1253,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1262,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1271,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1280,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1289,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1298,0.99,1,0.99
+355,35,Madalena,Sampaio,Portugal,Portugal,2013-04-10,2013,4,2013-04,1307,0.99,1,0.99
+356,49,Stanisław,Wójcik,Poland,Poland,2013-04-18,2013,4,2013-04,1321,0.99,1,0.99
+357,50,Enrique,Muñoz,Spain,Spain,2013-05-01,2013,5,2013-05,1322,0.99,1,0.99
+357,50,Enrique,Muñoz,Spain,Spain,2013-05-01,2013,5,2013-05,1323,0.99,1,0.99
+358,52,Emma,Jones,United Kingdom,United Kingdom,2013-05-01,2013,5,2013-05,1325,0.99,1,0.99
+358,52,Emma,Jones,United Kingdom,United Kingdom,2013-05-01,2013,5,2013-05,1327,0.99,1,0.99
+359,54,Steve,Murray,United Kingdom,United Kingdom,2013-05-02,2013,5,2013-05,1329,0.99,1,0.99
+359,54,Steve,Murray,United Kingdom,United Kingdom,2013-05-02,2013,5,2013-05,1331,0.99,1,0.99
+359,54,Steve,Murray,United Kingdom,United Kingdom,2013-05-02,2013,5,2013-05,1333,0.99,1,0.99
+359,54,Steve,Murray,United Kingdom,United Kingdom,2013-05-02,2013,5,2013-05,1335,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1339,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1343,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1347,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1351,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1355,0.99,1,0.99
+360,58,Manoj,Pareek,India,India,2013-05-03,2013,5,2013-05,1359,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1365,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1371,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1377,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1383,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1389,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1395,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1401,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1407,0.99,1,0.99
+361,5,František,Wichterlová,Czech Republic,Czech Republic,2013-05-06,2013,5,2013-05,1413,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1422,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1431,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1440,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1449,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1458,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1467,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1476,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1485,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1494,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1503,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1512,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1521,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1530,0.99,1,0.99
+362,14,Mark,Philips,Canada,Canada,2013-05-11,2013,5,2013-05,1539,0.99,1,0.99
+363,28,Julia,Barnett,USA,USA,2013-05-19,2013,5,2013-05,1553,0.99,1,0.99
+364,29,Robert,Brown,Canada,Canada,2013-06-01,2013,6,2013-06,1554,0.99,1,0.99
+364,29,Robert,Brown,Canada,Canada,2013-06-01,2013,6,2013-06,1555,0.99,1,0.99
+365,31,Martha,Silk,Canada,Canada,2013-06-01,2013,6,2013-06,1557,0.99,1,0.99
+365,31,Martha,Silk,Canada,Canada,2013-06-01,2013,6,2013-06,1559,0.99,1,0.99
+366,33,Ellie,Sullivan,Canada,Canada,2013-06-02,2013,6,2013-06,1561,0.99,1,0.99
+366,33,Ellie,Sullivan,Canada,Canada,2013-06-02,2013,6,2013-06,1563,0.99,1,0.99
+366,33,Ellie,Sullivan,Canada,Canada,2013-06-02,2013,6,2013-06,1565,0.99,1,0.99
+366,33,Ellie,Sullivan,Canada,Canada,2013-06-02,2013,6,2013-06,1567,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1571,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1575,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1579,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1583,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1587,0.99,1,0.99
+367,37,Fynn,Zimmermann,Germany,Germany,2013-06-03,2013,6,2013-06,1591,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1597,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1603,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1609,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1615,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1621,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1627,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1633,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1639,0.99,1,0.99
+368,43,Isabelle,Mercier,France,France,2013-06-06,2013,6,2013-06,1645,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1654,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1663,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1672,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1681,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1690,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1699,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1708,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1717,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1726,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1735,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1744,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1753,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1762,0.99,1,0.99
+369,52,Emma,Jones,United Kingdom,United Kingdom,2013-06-11,2013,6,2013-06,1771,0.99,1,0.99
+370,7,Astrid,Gruber,Austria,Austria,2013-06-19,2013,6,2013-06,1785,0.99,1,0.99
+371,8,Daan,Peeters,Belgium,Belgium,2013-07-02,2013,7,2013-07,1786,0.99,1,0.99
+371,8,Daan,Peeters,Belgium,Belgium,2013-07-02,2013,7,2013-07,1787,0.99,1,0.99
+372,10,Eduardo,Martins,Brazil,Brazil,2013-07-02,2013,7,2013-07,1789,0.99,1,0.99
+372,10,Eduardo,Martins,Brazil,Brazil,2013-07-02,2013,7,2013-07,1791,0.99,1,0.99
+373,12,Roberto,Almeida,Brazil,Brazil,2013-07-03,2013,7,2013-07,1793,0.99,1,0.99
+373,12,Roberto,Almeida,Brazil,Brazil,2013-07-03,2013,7,2013-07,1795,0.99,1,0.99
+373,12,Roberto,Almeida,Brazil,Brazil,2013-07-03,2013,7,2013-07,1797,0.99,1,0.99
+373,12,Roberto,Almeida,Brazil,Brazil,2013-07-03,2013,7,2013-07,1799,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1803,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1807,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1811,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1815,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1819,0.99,1,0.99
+374,16,Frank,Harris,USA,USA,2013-07-04,2013,7,2013-07,1823,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1829,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1835,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1841,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1847,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1853,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1859,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1865,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1871,0.99,1,0.99
+375,22,Heather,Leacock,USA,USA,2013-07-07,2013,7,2013-07,1877,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1886,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1895,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1904,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1913,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1922,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1931,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1940,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1949,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1958,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1967,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1976,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1985,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,1994,0.99,1,0.99
+376,31,Martha,Silk,Canada,Canada,2013-07-12,2013,7,2013-07,2003,0.99,1,0.99
+377,45,Ladislav,Kovács,Hungary,Hungary,2013-07-20,2013,7,2013-07,2017,0.99,1,0.99
+378,46,Hugh,O'Reilly,Ireland,Ireland,2013-08-02,2013,8,2013-08,2018,0.99,1,0.99
+378,46,Hugh,O'Reilly,Ireland,Ireland,2013-08-02,2013,8,2013-08,2019,0.99,1,0.99
+379,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-08-02,2013,8,2013-08,2021,0.99,1,0.99
+379,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-08-02,2013,8,2013-08,2023,0.99,1,0.99
+380,50,Enrique,Muñoz,Spain,Spain,2013-08-03,2013,8,2013-08,2025,0.99,1,0.99
+380,50,Enrique,Muñoz,Spain,Spain,2013-08-03,2013,8,2013-08,2027,0.99,1,0.99
+380,50,Enrique,Muñoz,Spain,Spain,2013-08-03,2013,8,2013-08,2029,0.99,1,0.99
+380,50,Enrique,Muñoz,Spain,Spain,2013-08-03,2013,8,2013-08,2031,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2035,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2039,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2043,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2047,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2051,0.99,1,0.99
+381,54,Steve,Murray,United Kingdom,United Kingdom,2013-08-04,2013,8,2013-08,2055,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2061,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2067,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2073,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2079,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2085,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2091,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2097,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2103,0.99,1,0.99
+382,1,Luís,Gonçalves,Brazil,Brazil,2013-08-07,2013,8,2013-08,2109,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2118,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2127,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2136,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2145,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2154,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2163,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2172,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2181,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2190,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2199,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2208,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2217,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2226,0.99,1,0.99
+383,10,Eduardo,Martins,Brazil,Brazil,2013-08-12,2013,8,2013-08,2235,0.99,1,0.99
+384,24,Frank,Ralston,USA,USA,2013-08-20,2013,8,2013-08,2249,0.99,1,0.99
+385,25,Victor,Stevens,USA,USA,2013-09-02,2013,9,2013-09,2250,0.99,1,0.99
+385,25,Victor,Stevens,USA,USA,2013-09-02,2013,9,2013-09,2251,0.99,1,0.99
+386,27,Patrick,Gray,USA,USA,2013-09-02,2013,9,2013-09,2253,0.99,1,0.99
+386,27,Patrick,Gray,USA,USA,2013-09-02,2013,9,2013-09,2255,0.99,1,0.99
+387,29,Robert,Brown,Canada,Canada,2013-09-03,2013,9,2013-09,2257,0.99,1,0.99
+387,29,Robert,Brown,Canada,Canada,2013-09-03,2013,9,2013-09,2259,0.99,1,0.99
+387,29,Robert,Brown,Canada,Canada,2013-09-03,2013,9,2013-09,2261,0.99,1,0.99
+387,29,Robert,Brown,Canada,Canada,2013-09-03,2013,9,2013-09,2263,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2267,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2271,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2275,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2279,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2283,0.99,1,0.99
+388,33,Ellie,Sullivan,Canada,Canada,2013-09-04,2013,9,2013-09,2287,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2293,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2299,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2305,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2311,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2317,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2323,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2329,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2335,0.99,1,0.99
+389,39,Camille,Bernard,France,France,2013-09-07,2013,9,2013-09,2341,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2350,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2359,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2368,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2377,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2386,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2395,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2404,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2413,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2422,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2431,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2440,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2449,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2458,0.99,1,0.99
+390,48,Johannes,Van der Berg,Netherlands,Netherlands,2013-09-12,2013,9,2013-09,2467,0.99,1,0.99
+391,3,François,Tremblay,Canada,Canada,2013-09-20,2013,9,2013-09,2481,0.99,1,0.99
+392,4,Bjørn,Hansen,Norway,Norway,2013-10-03,2013,10,2013-10,2482,0.99,1,0.99
+392,4,Bjørn,Hansen,Norway,Norway,2013-10-03,2013,10,2013-10,2483,0.99,1,0.99
+393,6,Helena,Holý,Czech Republic,Czech Republic,2013-10-03,2013,10,2013-10,2485,0.99,1,0.99
+393,6,Helena,Holý,Czech Republic,Czech Republic,2013-10-03,2013,10,2013-10,2487,0.99,1,0.99
+394,8,Daan,Peeters,Belgium,Belgium,2013-10-04,2013,10,2013-10,2489,0.99,1,0.99
+394,8,Daan,Peeters,Belgium,Belgium,2013-10-04,2013,10,2013-10,2491,0.99,1,0.99
+394,8,Daan,Peeters,Belgium,Belgium,2013-10-04,2013,10,2013-10,2493,0.99,1,0.99
+394,8,Daan,Peeters,Belgium,Belgium,2013-10-04,2013,10,2013-10,2495,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2499,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2503,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2507,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2511,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2515,0.99,1,0.99
+395,12,Roberto,Almeida,Brazil,Brazil,2013-10-05,2013,10,2013-10,2519,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2525,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2531,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2537,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2543,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2549,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2555,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2561,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2567,0.99,1,0.99
+396,18,Michelle,Brooks,USA,USA,2013-10-08,2013,10,2013-10,2573,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2582,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2591,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2600,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2609,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2618,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2627,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2636,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2645,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2654,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2663,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2672,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2681,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2690,0.99,1,0.99
+397,27,Patrick,Gray,USA,USA,2013-10-13,2013,10,2013-10,2699,0.99,1,0.99
+398,41,Marc,Dubois,France,France,2013-10-21,2013,10,2013-10,2713,0.99,1,0.99
+399,42,Wyatt,Girard,France,France,2013-11-03,2013,11,2013-11,2714,0.99,1,0.99
+399,42,Wyatt,Girard,France,France,2013-11-03,2013,11,2013-11,2715,0.99,1,0.99
+400,44,Terhi,Hämäläinen,Finland,Finland,2013-11-03,2013,11,2013-11,2717,0.99,1,0.99
+400,44,Terhi,Hämäläinen,Finland,Finland,2013-11-03,2013,11,2013-11,2719,0.99,1,0.99
+401,46,Hugh,O'Reilly,Ireland,Ireland,2013-11-04,2013,11,2013-11,2721,0.99,1,0.99
+401,46,Hugh,O'Reilly,Ireland,Ireland,2013-11-04,2013,11,2013-11,2723,0.99,1,0.99
+401,46,Hugh,O'Reilly,Ireland,Ireland,2013-11-04,2013,11,2013-11,2725,0.99,1,0.99
+401,46,Hugh,O'Reilly,Ireland,Ireland,2013-11-04,2013,11,2013-11,2727,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2731,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2735,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2739,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2743,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2747,0.99,1,0.99
+402,50,Enrique,Muñoz,Spain,Spain,2013-11-05,2013,11,2013-11,2751,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2757,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2763,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2769,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2775,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2781,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2787,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2793,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2799,0.99,1,0.99
+403,56,Diego,Gutiérrez,Argentina,Argentina,2013-11-08,2013,11,2013-11,2805,0.99,1,0.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2814,0.99,1,0.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2823,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2832,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2841,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2850,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2859,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2868,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2877,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2886,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2895,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2904,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2913,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2922,1.99,1,1.99
+404,6,Helena,Holý,Czech Republic,Czech Republic,2013-11-13,2013,11,2013-11,2931,0.99,1,0.99
+405,20,Dan,Miller,USA,USA,2013-11-21,2013,11,2013-11,2945,0.99,1,0.99
+406,21,Kathy,Chase,USA,USA,2013-12-04,2013,12,2013-12,2946,0.99,1,0.99
+406,21,Kathy,Chase,USA,USA,2013-12-04,2013,12,2013-12,2947,0.99,1,0.99
+407,23,John,Gordon,USA,USA,2013-12-04,2013,12,2013-12,2949,0.99,1,0.99
+407,23,John,Gordon,USA,USA,2013-12-04,2013,12,2013-12,2951,0.99,1,0.99
+408,25,Victor,Stevens,USA,USA,2013-12-05,2013,12,2013-12,2953,0.99,1,0.99
+408,25,Victor,Stevens,USA,USA,2013-12-05,2013,12,2013-12,2955,0.99,1,0.99
+408,25,Victor,Stevens,USA,USA,2013-12-05,2013,12,2013-12,2957,0.99,1,0.99
+408,25,Victor,Stevens,USA,USA,2013-12-05,2013,12,2013-12,2959,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2963,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2967,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2971,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2975,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2979,0.99,1,0.99
+409,29,Robert,Brown,Canada,Canada,2013-12-06,2013,12,2013-12,2983,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,2989,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,2995,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3001,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3007,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3013,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3019,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3025,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3031,0.99,1,0.99
+410,35,Madalena,Sampaio,Portugal,Portugal,2013-12-09,2013,12,2013-12,3037,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3046,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3055,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3064,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3073,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3082,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3091,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3100,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3109,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3118,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3127,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3136,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3145,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3154,0.99,1,0.99
+411,44,Terhi,Hämäläinen,Finland,Finland,2013-12-14,2013,12,2013-12,3163,0.99,1,0.99
+412,58,Manoj,Pareek,India,India,2013-12-22,2013,12,2013-12,3177,1.99,1,1.99
